@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-11-28T13:00:00Z</updated>
+  <updated>2026-11-28T20:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Internationals: Buchanan books World Cup place</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-buchanan-books-world-cup-place"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795897907/editorial/news/2026/11/28/GettyImages-2164864230.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5viCW3iRciB4KtXmccndnM</id>
+    <published>2026-11-28T20:00:00Z</published>
+    <updated>2026-11-28T20:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Under-18 Premier League report: Crystal Palace 0-1 Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/under-18-premier-league-report-crystal-palace-0-1-chelsea"/>
@@ -105,14 +114,5 @@
     <published>2026-11-27T00:00:00Z</published>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso: ‘It’s a difficult moment for everyone’</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-its-a-difficult-moment-for-everyone"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795819886/editorial/match-reports/2026-27/Nottingham%20Forest%20%28a%29/alonso-forest-a.jpg"/>
-    <id>tag:chelseafc.com,2026:news:33MjTytuX8kWrpTwgvWXin</id>
-    <published>2026-11-27T23:00:00Z</published>
-    <updated>2026-11-27T23:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
