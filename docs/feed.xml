@@ -4,9 +4,45 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-11-28T20:00:00Z</updated>
+  <updated>2026-11-29T09:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Inside the life of Livia Peng</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/inside-the-life-of-livia-peng"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795878383/editorial/news/2026/11/28/HAT22522_u6OeoO3P.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3QbOzD99zKJhLi5OCfPPXn</id>
+    <published>2026-11-29T09:00:00Z</published>
+    <updated>2026-11-29T09:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Internationals: Hamano helps Japan fight back against Brazil</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-hamano-helps-japan-fight-back-against-brazil"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795942072/editorial/news/2026/11/29/maika-hamano-japan-october-2026-stock.jpg"/>
+    <id>tag:chelseafc.com,2026:news:15xrGjntduWvibYRHBHqOg</id>
+    <published>2026-11-29T08:30:00Z</published>
+    <updated>2026-11-29T08:30:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Xabi Alonso: Solutions have to come from us</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-solutions-have-to-come-from-us"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795821888/editorial/news/2026/11/27/Xabi_Alonso_in_Chelsea_training.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7brAnuPDs17goYPGTb49Ss</id>
+    <published>2026-11-29T08:00:00Z</published>
+    <updated>2026-11-29T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Football hospitality: Two Blue Friday offers for Premier League tickets for Chelsea vs Crystal Palace</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/football-hospitality-two-blue-friday-offers-for-premier-league-tickets"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795777295/editorial/venue/Hospo/Club_Chelsea_offer_header_December_2026.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4lVQxpTEqrnWZKX0D7niO8</id>
+    <published>2026-11-29T04:00:00Z</published>
+    <updated>2026-11-29T04:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Internationals: Buchanan books World Cup place</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-buchanan-books-world-cup-place"/>
@@ -78,41 +114,5 @@
     <published>2026-11-28T06:00:00Z</published>
     <updated>2026-11-28T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>PL Highlights: Nottingham Forest 3-2 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-highlights-nottingham-forest-3-2-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795823834/video/2026/11/27/2MINS_Nottingham_Forest_3-2_Chelsea_EPL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4Fv01ZDgIeUFB6Gxl0hniw</id>
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>PL Extended: Nottingham Forest 3-2 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-nottingham-forest-3-2-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795825778/video/2026/11/27/EXT_Nottingham_Forest_3-2_Chelsea_EPL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:76YGaDtICIFyxpFozflwsQ</id>
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>PL Full Match: Nottingham Forest vs Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-nottingham-forest-vs-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795825781/video/2026/11/27/FULL_Nottingham_Forest_3-2_Chelsea_EPL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2vIBxk9PFGsLoHsN05GxZb</id>
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>'Not many things are going our way'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/alonso-post-nottingham-forest-3-2-chelsea-premier-league-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795826615/video/2026/11/27/16x9_Alonso_post-Nottingham_Forest_3-2_Chelsea_EPL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2d4pzMVsGNouGckmXz6oLB</id>
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
