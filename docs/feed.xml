@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-11-29T09:00:00Z</updated>
+  <updated>2026-11-29T17:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea vs Crystal Palace preview: TV channel, kick-off time and how to watch</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-crystal-palace-preview-tv-channel-kick-off-time-and-how-to-watch"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795973627/editorial/news/2026/11/29/chelsea-crystal-palace-2526.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3lDKMLvZo0c5WnPmVrOQfo</id>
+    <published>2026-11-29T17:00:00Z</published>
+    <updated>2026-11-29T17:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Inside the life of Livia Peng</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/inside-the-life-of-livia-peng"/>
@@ -104,15 +113,6 @@
     <id>tag:chelseafc.com,2026:news:1WqyKsihUO9xdJkD2CkV85</id>
     <published>2026-11-28T08:00:00Z</published>
     <updated>2026-11-28T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Henderson: Chelsea must improve quickly after Forest defeat</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/henderson-chelsea-must-improve-quickly-after-forest-defeat"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795820971/editorial/news/2026/11/27/GettyImages-2307175459.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2NUaYLbX6P5Vd7WOsgMAW5</id>
-    <published>2026-11-28T06:00:00Z</published>
-    <updated>2026-11-28T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
