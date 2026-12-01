@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-11-30T20:30:00Z</updated>
+  <updated>2026-12-01T09:50:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Vote for Chelsea’s November Goal of the Month</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/vote-for-chelsea-november-goal-of-the-month"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796039025/editorial/news/2026/11/30/emegha-celebration-leeds-_2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6S0scuMEpDSDJ0XCGYHXDG</id>
+    <published>2026-12-01T09:50:00Z</published>
+    <updated>2026-12-01T09:50:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea FC celebrated on new Royal Mail stamps and exclusive collectibles</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-fc-celebrated-on-new-royal-mail-stamps-and-exclusive-collectibles"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795518033/editorial/merchandise/Royal%20Mail%20stamps/Royal_Mail_Chelsea_stamp_1.jpg"/>
+    <id>tag:chelseafc.com,2026:news:39PI3gl6JhJfKzzRNo7ESz</id>
+    <published>2026-12-01T08:00:00Z</published>
+    <updated>2026-12-01T08:00:00Z</updated>
+    <summary>Article / On sale / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>OTD: Palmer inspires Blues to handsome Villa win</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/otd-palmer-inspires-blues-to-handsome-villa-win"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1764244520/editorial/news/2025/11/27/GettyImages-2187197432.jpg"/>
+    <id>tag:chelseafc.com,2026:news:79vOfEAg1nFBugFAavGABr</id>
+    <published>2025-11-27T00:00:00Z</published>
+    <updated>2025-11-27T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
   <entry>
     <title>Rabbaj helps Morocco into Under-17 World Cup quarter-finals</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/rabbaj-helps-morocco-into-under-17-world-cup-quarter-finals"/>
@@ -86,33 +113,6 @@
     <id>tag:chelseafc.com,2026:news:3QbOzD99zKJhLi5OCfPPXn</id>
     <published>2026-11-29T09:00:00Z</published>
     <updated>2026-11-29T09:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Internationals: Hamano helps Japan fight back against Brazil</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-hamano-helps-japan-fight-back-against-brazil"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795942072/editorial/news/2026/11/29/maika-hamano-japan-october-2026-stock.jpg"/>
-    <id>tag:chelseafc.com,2026:news:15xrGjntduWvibYRHBHqOg</id>
-    <published>2026-11-29T08:30:00Z</published>
-    <updated>2026-11-29T08:30:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso: Solutions have to come from us</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-solutions-have-to-come-from-us"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795821888/editorial/news/2026/11/27/Xabi_Alonso_in_Chelsea_training.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7brAnuPDs17goYPGTb49Ss</id>
-    <published>2026-11-29T08:00:00Z</published>
-    <updated>2026-11-29T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Internationals: Buchanan books World Cup place</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-buchanan-books-world-cup-place"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795897907/editorial/news/2026/11/28/GettyImages-2164864230.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5viCW3iRciB4KtXmccndnM</id>
-    <published>2026-11-28T20:00:00Z</published>
-    <updated>2026-11-28T20:00:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
