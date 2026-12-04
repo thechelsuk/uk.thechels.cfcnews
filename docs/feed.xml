@@ -4,9 +4,45 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-04T15:40:00Z</updated>
+  <updated>2026-12-04T22:30:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Xabi Alonso issues update on Joao Pedro</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-issues-update-on-joao-pedro"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796395468/editorial/news/2026/12/04/joao-pedro-stock-2627.jpg"/>
+    <id>tag:chelseafc.com,2026:news:msTAQmlWI8VKFjbIjAVNM</id>
+    <published>2026-12-04T22:30:00Z</published>
+    <updated>2026-12-04T22:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Alonso highlights Estevao’s magic and attacking duo’s influence</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-highlights-estevaos-magic-and-attacking-duos-influence"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796401488/editorial/news/2026/12/04/DTW_4629-3522157_ACt6jwZI.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4UwFIloOOXXJDvCIoGmmwD</id>
+    <published>2026-12-04T19:00:00Z</published>
+    <updated>2026-12-04T19:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Training gallery: Ready for Liverpool!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-ready-for-liverpool"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796399755/editorial/news/2026/12/04/CL1_6704_OQDojiXJ.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3ddVyYhJNS3hKAyHYXfOVl</id>
+    <published>2026-12-04T17:00:00Z</published>
+    <updated>2026-12-04T17:00:00Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Cobham Unseen: pre-Liverpool (h)</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/cobham-unseen-pre-liverpool-h-premier-league-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796402097/video/2026/12/04/261204-CobhamUnseen_thumbnail.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4Qs0QddeBRMbGeeIT59O9E</id>
+    <published>2026-12-04T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
   <entry>
     <title>Alonso on harnessing togetherness and winning energy</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-harnessing-togetherness-and-winning-energy"/>
@@ -35,15 +71,6 @@
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
   <entry>
-    <title>Chelsea vs Liverpool | Blues. Reds. Box office.</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/hype-pre-liverpool-h-premier-league-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796398790/video/2026/12/04/Screenshot_2026-12-04_at_15.05.15.png"/>
-    <id>tag:chelseafc.com,2026:news:7MdU2uPBPFK4MXBpArrIZg</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
     <title>Chelsea Under-18s discover FA Youth Cup fourth round opponents</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-under-18s-discover-fa-youth-cup-fourth-round-opponents"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796204546/editorial/news/2026/12/02/FA_Youth_Cup_trophy.jpg"/>
@@ -57,6 +84,15 @@
     <link rel="alternate" href="https://www.chelseafc.com/en/video/alonso-press-conference-pre-liverpool-h-epl-2026-27"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796392549/video/2026/12/04/261204_Presser_thumbnail.jpg"/>
     <id>tag:chelseafc.com,2026:news:3sUlQp0VJakB1gqyYfXylu</id>
+    <published>2026-12-04T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Chelsea vs Liverpool | Blues. Reds. Box office.</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/hype-pre-liverpool-h-premier-league-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796398790/video/2026/12/04/Screenshot_2026-12-04_at_15.05.15.png"/>
+    <id>tag:chelseafc.com,2026:news:7MdU2uPBPFK4MXBpArrIZg</id>
     <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
@@ -78,41 +114,5 @@
     <published>2026-12-04T15:20:00Z</published>
     <updated>2026-12-04T15:20:00Z</updated>
     <summary>Article / Academy / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Vote for your Chelsea Women's Constant Contact Goal of the Month</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-women-constant-contact-goal-of-the-month-vote-november-2026"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1793553595/editorial/news/2026/11/01/dragoni-charlton-goal.jpg"/>
-    <id>tag:chelseafc.com,2026:news:71p94XVWZYoqL10TJL8oXK</id>
-    <published>2026-12-04T12:30:00Z</published>
-    <updated>2026-12-04T12:30:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea vs Liverpool: All you need to know</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-all-you-need-to-know-26-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796384672/editorial/news/2026/12/04/GettyImages-2306198815.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1uLKKbv2hQDKncVvqV62ww</id>
-    <published>2026-12-04T12:00:00Z</published>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>November Chelsea Goal of the Month winner revealed! </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/november-chelsea-goal-of-the-month-winner-revealed"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796382454/editorial/news/2026/12/04/emegha-goal-leeds-first.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1e8jTiYtGVY57SMQKzG9N3</id>
-    <published>2026-12-04T11:30:00Z</published>
-    <updated>2026-12-04T11:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Martinez recalls how he 'learned the hard way' in programme exclusive</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/martinez-recalls-how-he-learned-the-hard-way-in-programme-exclusive"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796321185/editorial/news/2026/12/03/prog_cover_website_liverpool.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2kpHpIAvGfMLthgAGqwLMU</id>
-    <published>2026-12-04T11:00:00Z</published>
-    <updated>2026-12-04T11:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
