@@ -4,9 +4,27 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-05T18:00:00Z</updated>
+  <updated>2026-12-06T00:06:15Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Internationals: Bronze hits England milestone amid World Cup joy and heartbreak</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-bronze-hits-england-milestone-amid-world-cup-joy-and"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796508622/editorial/news/2026/12/05/GettyImages-2307806813.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3IQ1pgzOz5Nx48XMA8nCZ8</id>
+    <published>2026-12-06T00:06:15Z</published>
+    <updated>2026-12-06T00:06:15Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Magnificent Moi: Alonso, Emegha and Lavia react to Caicedo's Liverpool masterclass</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/magnificent-moi-alonso-emegha-lavia-react-caicedo-liverpool-masterclass"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796498556/editorial/match-reports/2026-27/Liverpool%20home/Caicedo_vs_Liverpool.jpg"/>
+    <id>tag:chelseafc.com,2026:news:47iWV06ReUUaFprB1WYYGp</id>
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Match gallery: 35 photos of the Blues dismantling Liverpool</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-gallery-35-photos-of-the-blues-dismantling-liverpool"/>
@@ -15,6 +33,24 @@
     <published>2026-12-05T18:00:00Z</published>
     <updated>2026-12-05T18:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Full Match: Chelsea vs Liverpool</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-chelsea-vs-liverpool-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796485644/video/2026/12/05/FULL-MATCH.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2Xvb4DDssDcQavYRYioLxF</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Extended: Chelsea 3-0 Liverpool</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-chelsea-3-0-liverpool-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796485644/video/2026/12/05/EXTENDED_copy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1ijfl2XafrIcb0mcsmPJEZ</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
   </entry>
   <entry>
     <title>Highlights: Chelsea 3-0 Liverpool</title>
@@ -77,42 +113,6 @@
     <id>tag:chelseafc.com,2026:news:qIfACTreiwSsJXsUBkFYx</id>
     <published>2026-12-05T14:28:00Z</published>
     <updated>2026-12-05T14:28:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso on Caicedo's role against Liverpool</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-caicedos-role-against-liverpool"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796471716/editorial/match-reports/2026-27/Liverpool%20home/GettyImages-2308369258.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1IoZ4LxeHMyaOefEdY6LyJ</id>
-    <published>2026-12-05T12:00:00Z</published>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Confirmed Chelsea line up vs Liverpool</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-liverpool-dec-5"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796468048/editorial/match-reports/2026-27/Liverpool%20home/Chelsea_shirts_pre-match.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1EWRUecZqLFrACQyYex8WD</id>
-    <published>2026-12-05T11:15:00Z</published>
-    <updated>2026-12-05T11:15:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso on Acheampong’s versatility and why Barco is ‘very close’ to starting</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-acheampongs-versatility-and-why-barco-is-very-close-to-starting"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796398219/editorial/news/2026/12/04/acheampong-chelsea-169.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1O2UZYSZeq46QBJZN96ckx</id>
-    <published>2026-12-05T08:00:00Z</published>
-    <updated>2026-12-05T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea vs Liverpool: Key statistics and facts</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-key-statistics-and-facts-26-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796403852/editorial/news/2026/12/04/GettyImages-2302430614.jpg"/>
-    <id>tag:chelseafc.com,2026:news:grsbp2O8utS6I86Jdjplt</id>
-    <published>2026-12-05T04:00:00Z</published>
-    <updated>2026-12-05T04:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
