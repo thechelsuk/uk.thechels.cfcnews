@@ -4,17 +4,35 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-06T00:06:15Z</updated>
+  <updated>2026-12-06T09:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
   <entry>
-    <title>Internationals: Bronze hits England milestone amid World Cup joy and heartbreak</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-bronze-hits-england-milestone-amid-world-cup-joy-and"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796508622/editorial/news/2026/12/05/GettyImages-2307806813.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3IQ1pgzOz5Nx48XMA8nCZ8</id>
-    <published>2026-12-06T00:06:15Z</published>
-    <updated>2026-12-06T00:06:15Z</updated>
+    <title>Revealed: Your Player of the Match against Liverpool!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-liverpool"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796545966/editorial/news/2026/12/06/estevao-moises-caicedo-liverpool-december-2026.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1kOelSCMQaW8MFMCDwzC83</id>
+    <published>2026-12-06T09:00:00Z</published>
+    <updated>2026-12-06T09:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Buchanan lifts Concacaf W Championship trophy on night of mixed emotions for Blues</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/mixed-emotions-for-blues-in-concacaf-final"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796541834/editorial/news/2026/12/06/kadeisha-buchanan-concacaf-final-2026.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1DzcpHKSwWM0fQnsTEH90n</id>
+    <published>2026-12-06T07:30:00Z</published>
+    <updated>2026-12-06T07:30:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Xabi Alonso on creating defensive stability and his Chelsea soldier </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-creating-defensive-stability-and-his-chelsea-soldier"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796505115/editorial/match-reports/2026-27/Liverpool%20home/Xabi_Alonso_Chelsea_manager_vs_Liverpool.jpg"/>
+    <id>tag:chelseafc.com,2026:news:dM1YQDcoFvHm5jhn4mxKN</id>
+    <published>2026-12-06T07:00:14Z</published>
+    <updated>2026-12-06T07:00:14Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
   <entry>
     <title>Magnificent Moi: Alonso, Emegha and Lavia react to Caicedo's Liverpool masterclass</title>
@@ -24,6 +42,15 @@
     <published>2026-12-06T00:00:00Z</published>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Internationals: Bronze hits England milestone amid World Cup joy and heartbreak</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-bronze-hits-england-milestone-amid-world-cup-joy-and"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796508622/editorial/news/2026/12/05/GettyImages-2307806813.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3IQ1pgzOz5Nx48XMA8nCZ8</id>
+    <published>2026-12-06T00:06:15Z</published>
+    <updated>2026-12-06T00:06:15Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
   <entry>
     <title>Match gallery: 35 photos of the Blues dismantling Liverpool</title>
@@ -87,32 +114,5 @@
     <published>2026-12-05T00:00:00Z</published>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso: 'The game was the most complete we've played' </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-the-game-was-the-most-complete-weve-played"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796486604/editorial/match-reports/2026-27/Liverpool%20home/Xabi_Alonso_vs_Liverpool_fist_pump.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4Mn1wbRg4vAFBKIQiLvO7</id>
-    <published>2026-12-05T16:00:00Z</published>
-    <updated>2026-12-05T16:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Internationals: Hamano nets goal in thrilling Japan win</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/internationals-hamano-nets-goal-in-thrilling-japan-win"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796485734/editorial/news/2026/12/05/GettyImages-2308371961.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2vBKtQM7bc51kNSL47MYv1</id>
-    <published>2026-12-05T15:00:00Z</published>
-    <updated>2026-12-05T15:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Match report: Chelsea 3-0 Liverpool</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-chelsea-3-0-liverpool"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796481251/editorial/match-reports/2026-27/Liverpool%20home/Estevao_celebrates_vs_Liverpool.jpg"/>
-    <id>tag:chelseafc.com,2026:news:qIfACTreiwSsJXsUBkFYx</id>
-    <published>2026-12-05T14:28:00Z</published>
-    <updated>2026-12-05T14:28:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
