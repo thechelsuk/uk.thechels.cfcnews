@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-07T18:50:00Z</updated>
+  <updated>2026-12-08T08:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Emegha pleased to repay the fans with goals</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/emegha-pleased-to-repay-the-fans-with-goals"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796660609/editorial/news/2026/12/07/GettyImages-2307733223.jpg"/>
+    <id>tag:chelseafc.com,2026:news:QCXaUDSOvE9KvOq4KXVbI</id>
+    <published>2026-12-08T08:00:00Z</published>
+    <updated>2026-12-08T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea discover FA Cup third round opponents</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-discover-fa-cup-third-round-opponents-2627"/>
@@ -105,14 +114,5 @@
     <published>2025-12-06T00:00:00Z</published>
     <updated>2025-12-06T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Four in four: How Emmanuel Emegha has found his feet at Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/four-in-four-how-emmanuel-emegha-has-found-his-feet-at-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796576234/editorial/news/2026/12/06/emmanuel-emegha-liverpool-december-2026_1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6Gd3KwBcETs7NJmzaIazoL</id>
-    <published>2026-12-06T17:00:00Z</published>
-    <updated>2026-12-06T17:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
