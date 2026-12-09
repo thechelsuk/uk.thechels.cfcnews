@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-08T17:00:00Z</updated>
+  <updated>2026-12-08T22:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>EFL Trophy report: MK Dons 4-1 Cobham Next Gen</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/efl-trophy-report-mk-dons-4-1-cobham-next-gen"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796765865/editorial/Academy/DAR_0072-2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3gS8MBs1sz8InHskvQ0UFR</id>
+    <published>2026-12-08T22:00:00Z</published>
+    <updated>2026-12-08T22:00:00Z</updated>
+    <summary>Article / Cobham Next Gen / date-source:article</summary>
+  </entry>
   <entry>
     <title>Training gallery: Building momentum</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-building-momentum"/>
@@ -80,6 +89,15 @@
     <summary>Article / Cobham Next Gen / date-source:article</summary>
   </entry>
   <entry>
+    <title>Highlights: MK Dons vs Cobham Next Gen</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-highlights-mk-dons-vs-cobham-next-gen-u21-premier-league-2026-27-08-12-"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796768674/video/2026/12/08/HIGHLIGHTS.jpg"/>
+    <id>tag:chelseafc.com,2026:news:77IcoSsAkAZQO2DVNJM6Nr</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>Keeping up with the Pookies | S4 EP 9 </title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/keeping-up-with-the-pookies-or-s4-ep-9"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796661566/video/2026/12/07/Chelsea_thumb_31_1.png"/>
@@ -89,30 +107,12 @@
     <summary>Video / Video / date-source:path-date</summary>
   </entry>
   <entry>
-    <title>Hand-painted or specially printed: Limited-edition Chelsea shirts launched today</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/hand-painted-or-specially-printed-limited-edition-chelsea-shirts-launched"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796212420/editorial/kit%20launches%202026-27/Hard%20in%20the%20Paint/Hard_in_the_Paint_hand-painted_shirt_1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1F4wYonRXthxSyNhxhnOYi</id>
-    <published>2026-12-08T09:00:00Z</published>
-    <updated>2026-12-08T09:00:00Z</updated>
-    <summary>Article / On sale / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Emegha pleased to repay the fans with goals</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/emegha-pleased-to-repay-the-fans-with-goals"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796660609/editorial/news/2026/12/07/GettyImages-2307733223.jpg"/>
-    <id>tag:chelseafc.com,2026:news:QCXaUDSOvE9KvOq4KXVbI</id>
-    <published>2026-12-08T08:00:00Z</published>
-    <updated>2026-12-08T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Best Reece James moments </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/best-reece-james-moments-12-2025"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1764928044/video/2025/12/05/reece_james_best_moment_s_bday.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7Ox5Eg6DkKwfZ1aitXUC8</id>
-    <published>2025-12-05T00:00:00Z</published>
-    <updated>2025-12-05T00:00:00Z</updated>
+    <title>EFL Trophy Full Match: MK Dons vs Cobham Next Gen</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/efltophy-full-match-mk-dons-vs-cobham-next-gen-2026-27-08-12"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796771869/video/2026/12/08/FULL_MATCH.jpg"/>
+    <id>tag:chelseafc.com,2026:news:k8YL8hDtfYFIBJTsqTqoZ</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
