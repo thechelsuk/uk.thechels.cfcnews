@@ -8,6 +8,15 @@
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
   <entry>
+    <title>OTD: Millie Bright signed for Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/millie-bright-through-the-years-2024"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1741185104/video/2025/03/05/millie_bright_shirts.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4PvpbhCnGq1T8kAw5KTHBZ</id>
+    <published>2025-03-05T00:00:00Z</published>
+    <updated>2025-03-05T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>Chelsea Women's Constant Contact November Goal of the Month revealed!</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-womens-constant-contact-november-goal-of-the-month-revealed"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796828108/editorial/news/2026/12/09/sandy-baltimore-gotm-winner-nov-26.jpg"/>
@@ -105,14 +114,5 @@
     <published>2025-12-09T00:00:00Z</published>
     <updated>2025-12-09T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>EFL Trophy report: MK Dons 4-1 Cobham Next Gen</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/efl-trophy-report-mk-dons-4-1-cobham-next-gen"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796765865/editorial/Academy/DAR_0072-2.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3gS8MBs1sz8InHskvQ0UFR</id>
-    <published>2026-12-08T22:00:00Z</published>
-    <updated>2026-12-08T22:00:00Z</updated>
-    <summary>Article / Cobham Next Gen / date-source:article</summary>
   </entry>
 </feed>
