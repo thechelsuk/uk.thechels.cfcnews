@@ -4,9 +4,54 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-12T21:30:00Z</updated>
+  <updated>2026-12-13T13:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Alonso: Blues hard work paid off at Manchester City</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-blues-hard-work-paid-off-at-manchester-city"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797156248/editorial/news/2026/12/13/GettyImages-2308958049.jpg"/>
+    <id>tag:chelseafc.com,2026:news:64GHBkjpgXhZxVJJd29OQr</id>
+    <published>2026-12-13T13:00:00Z</published>
+    <updated>2026-12-13T13:00:00Z</updated>
+    <summary>Article / News / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Bronze: We finally got the goals we deserved</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bronze-we-finally-got-the-goals-we-deserved"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797088648/editorial/news/2026/12/12/HAT22645_zD32MuyU_copy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2HcSCVeMMCrRQrqrMytggl</id>
+    <published>2026-12-13T10:00:00Z</published>
+    <updated>2026-12-13T10:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Revealed: Your Player of the Match against Manchester City!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-manchester-city"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797152877/GettyImages-2309540926_1_rrztt2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:nKf3wjULXVSwr2nFVtQ8A</id>
+    <published>2026-12-13T09:00:00Z</published>
+    <updated>2026-12-13T09:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Bompastor explains how Chelsea are targeting sustained success at the top level</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bompastor-explains-how-chelsea-are-targeting-sustained-success-at-the-top"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797096022/editorial/news/2026/12/12/GettyImages-2309503257.jpg"/>
+    <id>tag:chelseafc.com,2026:news:uKhdkMRlizkbGiiySGlQp</id>
+    <published>2026-12-13T08:00:00Z</published>
+    <updated>2026-12-13T08:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Morgan Rogers: We can take plenty of positives</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/morgan-rogers-we-can-take-plenty-of-positives"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797108523/editorial/match-reports/2026-27/Man%20City%20%28A%29/rogers-city-a-celebs.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5chi1jpptHt2M2bXL6Y3oL</id>
+    <published>2026-12-13T06:00:00Z</published>
+    <updated>2026-12-13T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Extended: Manchester City 3-3 Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-manchester-city-3-3-chelsea-or-premier-league-or-2026-27"/>
@@ -69,50 +114,5 @@
     <published>2026-12-12T19:46:00Z</published>
     <updated>2026-12-12T19:46:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso: 'It was a hard battle'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/xabi-alonso-post-city-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797123847/video/2026/12/12/REACTIONS_1.png"/>
-    <id>tag:chelseafc.com,2026:news:481oo1WM1imvWyxZamxkAM</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Kaptein: 'Unbelievable team performance'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/kaptein-post-lionesses-wsl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797096180/video/2026/12/12/Kaptein_Thumbnail.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1m0b9ujdcdjmWqdBuSfSDn</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Bompastor: 'I really enjoyed this game'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/sonia-bompastor-post-lionesses-wsl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797096217/video/2026/12/12/Sonia_Thumbnail.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7zSLgtBU6MGxgR0irft4jW</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>WSL Full Match: Chelsea Women vs London City Lionesses</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/wsl-full-match-2026-12-12"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797100198/video/2026/12/12/261212_FullMatch_Thumbnail.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5fglKcNGDU6hwM2IiehDGN</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>WSL Highlights: Chelsea Women 5-1 London City Lionesses</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/wsl-highlights-womens-super-league-2026-12-12"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797093096/video/2026/12/12/261212_HIGHLIGHTS_Thumb.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7f9MlBD09FVJdn8gFBvpfm</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
