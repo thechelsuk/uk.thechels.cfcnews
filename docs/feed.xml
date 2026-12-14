@@ -4,9 +4,54 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-13T13:00:00Z</updated>
+  <updated>2026-12-13T17:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Alyssa Thompson: Being a Chelsea player is an honour</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alyssa-thompson-being-a-chelsea-player-is-an-honour"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797099948/editorial/news/2026/12/12/GettyImages-2309489276.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3gmUNrbUIJMPpVEEbK63Ht</id>
+    <published>2026-12-13T17:00:00Z</published>
+    <updated>2026-12-13T17:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Women's FA Cup fourth-round draw 2026/27: How to watch, Chelsea's ball number and fixture dates</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-fa-cup-fourth-round-draw-2026-27-how-to-watch-chelseas-ball-number"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797169633/editorial/news/2026/12/13/GettyImages-2215128852.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4SFtj9GWEsnjpgHjRArn55</id>
+    <published>2026-12-13T16:00:00Z</published>
+    <updated>2026-12-13T16:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Romeo Lavia praises Chelsea character after Man City display</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/romeo-lavia-praises-chelsea-character-after-man-city-display"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797162003/editorial/news/2026/12/13/GettyImages-2309537173.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2yaqOPBM5dSWNDpoduR4DO</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>Article / News / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Match gallery: 25 pictures from our six-goal thriller against Manchester City</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/match-gallery-25-pictures-from-our-six-goal-thriller-against-manchester-city"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797173473/GettyImages-2309537439_1_bbtnm3.jpg"/>
+    <id>tag:chelseafc.com,2026:news:20d1lI3gPnVkhjMjqBaGum</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Attacker voted Star of the Match against London City Lionesses!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/attacker-voted-star-of-the-match-against-london-city-lionesses"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797183989/editorial/news/2026/12/13/GettyImages-2309489306.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1ZOVjTII9LF9Q6Dppo2jIy</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Alonso: Blues hard work paid off at Manchester City</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-blues-hard-work-paid-off-at-manchester-city"/>
@@ -15,6 +60,24 @@
     <published>2026-12-13T13:00:00Z</published>
     <updated>2026-12-13T13:00:00Z</updated>
     <summary>Article / News / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Lavia vs Man City</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/romeo-lavia-vs-manchester-city-a-premier-league-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797185751/video/2026/12/13/Lavia_COMP_16x9.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4POe5kBG9HUUwaeZwoKGjE</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Cobham Next Gen vs Wolves U21: How to watch it live</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-cobham-next-gen-vs-wolves-u21-how-to-watch-it-live"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797173071/editorial/CL2_1607_NCcUB1NZ.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1hrr1UfWbyGyAsKOjCHxJT</id>
+    <published>2026-12-13T12:00:00Z</published>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <summary>Article / Cobham Next Gen / date-source:article</summary>
   </entry>
   <entry>
     <title>Bronze: We finally got the goals we deserved</title>
@@ -50,69 +113,6 @@
     <id>tag:chelseafc.com,2026:news:5chi1jpptHt2M2bXL6Y3oL</id>
     <published>2026-12-13T06:00:00Z</published>
     <updated>2026-12-13T06:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Extended: Manchester City 3-3 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-manchester-city-3-3-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797105897/video/2026/12/12/extended.png"/>
-    <id>tag:chelseafc.com,2026:news:2T1HNGm8JXl9l3VYIDiTeY</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Full Match: Manchester City vs Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-manchester-city-vs-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797105897/video/2026/12/12/Full_match.png"/>
-    <id>tag:chelseafc.com,2026:news:5tyEvhIZS4nrSNR11qYixd</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Highlights: Manchester City 3-3 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-highlights-manchester-city-3-3-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797105897/video/2026/12/12/HIGHLIGHTS.png"/>
-    <id>tag:chelseafc.com,2026:news:3HswnKs4oYS3HwFensXBed</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Alonso shares his mixed feelings on game of two halves against Manchester City</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-shares-his-mixed-feelings-on-game-of-two-halves-against-manchester"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797106135/editorial/match-reports/2026-27/Man%20City%20%28A%29/GettyImages-2308966035.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3lwVSzGis2oC4aFL496F6P</id>
-    <published>2026-12-12T21:30:00Z</published>
-    <updated>2026-12-12T21:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Rogers: 'It was tough but we showed a lot of character'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/morgan-rogers-post-city-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797123847/video/2026/12/12/REACTIONS.png"/>
-    <id>tag:chelseafc.com,2026:news:3zdyPD6Yhq22xXJ3qk6LEb</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Alonso updates on Emegha and Caicedo after Manchester City draw</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-updates-on-emegha-and-caicedo-after-manchester-city-draw"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797108009/editorial/match-reports/2026-27/Man%20City%20%28A%29/GettyImages-2309524982.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7JWGmw4YIRE9wnIbbJeLTZ</id>
-    <published>2026-12-12T20:30:00Z</published>
-    <updated>2026-12-12T20:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Match report: Manchester City 3-3 Chelsea </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-manchester-city-3-3-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797104728/editorial/match-reports/2026-27/Man%20City%20%28A%29/palmer-rogers-celebs.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6KyUHcF8VjLAWQlnJB9lqD</id>
-    <published>2026-12-12T19:46:00Z</published>
-    <updated>2026-12-12T19:46:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
