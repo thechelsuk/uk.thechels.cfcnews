@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-15T16:15:00Z</updated>
+  <updated>2026-12-15T21:28:14Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Key talking points from Sonia Bompastor ahead of Leuven clash</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/key-talking-points-from-sonia-bompastor-ahead-of-leuven-clash"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797367064/editorial/news/2026/12/15/GettyImages-2309913311.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5e28etf12zm94X6NDEVBHM</id>
+    <published>2026-12-15T21:28:14Z</published>
+    <updated>2026-12-15T21:28:14Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Bompastor provides updates on Baltimore, Nusken and Ramirez for Leuven</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bompastor-provides-updates-on-baltimore-nusken-and-ramirez-for-leuven"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797366857/editorial/news/2026/12/15/HAT18949_pdRZIytu_copy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5HgMi8HLIsw6ViMDN7GILG</id>
+    <published>2026-12-15T21:00:00Z</published>
+    <updated>2026-12-15T21:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Women travelling squad confirmed for OH Leuven</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-women-travelling-squad-confirmed-for-oh-leuven"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797350701/editorial/news/2026/12/15/HAT11282_Kik3KYWz_copy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2u0YrUuFWcb00N6fjOYnLn</id>
+    <published>2026-12-15T19:15:00Z</published>
+    <updated>2026-12-15T19:15:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Training gallery: Preparations for Villa begin</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-preparations-for-villa-begin"/>
@@ -87,32 +114,5 @@
     <published>2026-12-15T10:45:00Z</published>
     <updated>2026-12-15T10:45:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>OH Leuven vs Chelsea Women: How to watch, kick-off time, live stream info</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/oh-leuven-vs-chelsea-women-how-to-watch-kick-off-time-live-stream-info"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796839168/editorial/news/2026/12/09/GettyImages-2306163856.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6pMnmGXB2m574umlM6bprc</id>
-    <published>2026-12-15T07:00:00Z</published>
-    <updated>2026-12-15T07:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Vote for Chelsea’s eight nominees in the EA Sports FC 27 Team of the Year!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/vote-for-chelseas-eight-nominees-in-the-ea-sports-fc-27-team-of-the-year"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797330387/editorial/news/2026/12/14/joao-pedro-rogers-fifa-toty.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2QFuOobFWRKH9SqsKwEurG</id>
-    <published>2026-12-15T10:30:00Z</published>
-    <updated>2026-12-15T10:30:00Z</updated>
-    <summary>Article / News / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>PL2 Highlights: Cobham Next Gen vs Wolves U21</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-highlights-cobham-next-gen-vs-wolves-u21-u21-premier-league-2026-27-14-"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797285839/video/2026/12/14/HIGHLIGHTS_WOLVES_U21.jpg"/>
-    <id>tag:chelseafc.com,2026:news:70XR5JU07GYAiW1FMjSpLK</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
