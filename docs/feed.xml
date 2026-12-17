@@ -4,9 +4,63 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-17T06:00:00Z</updated>
+  <updated>2026-12-17T13:30:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Match gallery: The best of a brilliant win in Belgium</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/match-gallery-the-best-of-a-brilliant-win-in-belgium"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797514102/editorial/news/2026/12/17/GettyImages-2310237982.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6zT0ZB0wWdqlo0K9BQhFUe</id>
+    <published>2026-12-17T13:30:00Z</published>
+    <updated>2026-12-17T13:30:00Z</updated>
+    <summary>Gallery / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Classic Match: Everton 2-3 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-classic-match-everton-2-3-chelsea-or-premier-league-2006-07"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797435219/video/2026/12/16/Everton_v_Chelsea_2006_1.png"/>
+    <id>tag:chelseafc.com,2026:news:6zl6zyWD4bJFiSgHXMTSGM</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Bompastor: I'm really happy for Las and Brown</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bompastor-im-really-happy-for-las-and-brown"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797459699/editorial/news/2026/12/16/Nelly_Las_and_Lola_Brown_post-match_against_Leuven.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6wKxZIIIfUpBmsw0huOGR4</id>
+    <published>2026-12-17T11:00:00Z</published>
+    <updated>2026-12-17T11:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Vote for your favourite Frank Lampard goal</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/vote-for-your-favourite-frank-lampard-goal-web"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797334633/editorial/news/2026/12/15/GettyImages-611490908.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2i0cUz2hHZWHNRxBnOlzTP</id>
+    <published>2026-12-17T11:00:00Z</published>
+    <updated>2026-12-17T11:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Top Lampard Goals</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/top-frank-lampard-goals-or-super-frank"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797352720/video/2026/12/15/261215_Lampard_topgoals.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4sqBvJ420JOJPTW7DlGgOw</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Attacker voted Star of the Match against OH Leuven!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/attacker-voted-star-of-the-match-against-oh-leuven"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797506503/editorial/news/2026/12/17/GettyImages-2310252155.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2qh16w2OMIKXpKOPCvv7bK</id>
+    <published>2026-12-17T10:00:00Z</published>
+    <updated>2026-12-17T10:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Cuthbert: I'm buzzing for Nelly and Lola</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/cuthbert-im-buzzing-for-nelly-and-lola"/>
@@ -60,59 +114,5 @@
     <published>2026-12-16T22:45:00Z</published>
     <updated>2026-12-16T22:45:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Bompastor: 'I'm really happy for Nelly and Lola'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/sonia-bompastor-post-oh-leuven-0-4-chelsea-uwcl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797463385/video/2026/12/16/16x9_Bompastor_post-OH_Leuven_0-4_Chelsea_UWCL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4Fr8cBxCeIFV2vvZ1hCp8B</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Las: 'I'm a bit speechless'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/nelly-las-post-oh-leuven-0-4-chelsea-uwcl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797463387/video/2026/12/16/16x9_Las_post-OH_Leuven_0-4_Chelsea_UWCL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1FlgVM71ivVEJEiDl0xyXz</id>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Match report: OH Leuven 0-4 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-oh-leuven-0-4-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797457671/editorial/news/2026/12/16/HAT14550_V3qogdDZ_copy.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6nPQQ7sQAjjhOsVlsycXdL</id>
-    <published>2026-12-16T22:05:00Z</published>
-    <updated>2026-12-16T22:05:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Vote for your Star of the Match against OH Leuven!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/vote-for-your-star-of-the-match-against-oh-leuven"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797457374/editorial/news/2026/12/16/HAT25729_XD8sWwEC_copy.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4BMHIqW8kX49Ht83OhLHgz</id>
-    <published>2026-12-16T22:05:00Z</published>
-    <updated>2026-12-16T22:05:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Confirmed Chelsea line up vs OH Leuven</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-oh-leuven"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797443370/editorial/news/2026/12/16/HAT13285_piWTnTm7_copy.jpg"/>
-    <id>tag:chelseafc.com,2026:news:54p6LTkNTAQQhq809m8k7i</id>
-    <published>2026-12-16T18:45:00Z</published>
-    <updated>2026-12-16T18:45:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Training gallery: Building through the week</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-building-through-the-week"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797447815/editorial/news/2026/12/16/Colwill_DTW_5655.jpg"/>
-    <id>tag:chelseafc.com,2026:news:35CBTgzjC0K23HLKWYqALO</id>
-    <published>2026-12-16T18:30:00Z</published>
-    <updated>2026-12-16T18:30:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
   </entry>
 </feed>
