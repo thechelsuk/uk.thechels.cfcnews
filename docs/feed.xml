@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-16T23:30:00Z</updated>
+  <updated>2026-12-17T06:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Cuthbert: I'm buzzing for Nelly and Lola</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/cuthbert-im-buzzing-for-nelly-and-lola"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797465434/editorial/news/2026/12/16/HAT27859_a8yIPnyM_copy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2UQ1K3UqcemYKmtA05L51J</id>
+    <published>2026-12-17T06:00:00Z</published>
+    <updated>2026-12-17T06:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Bompastor on sealing quarter-final spot and bonus for Brighton</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bompastor-on-sealing-quarter-final-spot-and-bonus-for-brighton"/>
@@ -21,6 +30,24 @@
     <link rel="alternate" href="https://www.chelseafc.com/en/video/uwcl-highlights-oh-leuven-0-4-chelsea-women-2026-27"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797463391/video/2026/12/16/261216_UWCL_OHL_CHELSEA_3MIN_HLS.jpg"/>
     <id>tag:chelseafc.com,2026:news:6m0NVJ2zouWxrQabsA6iPh</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>UWCL Extended: OH Leuven 0-4 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/uwcl-extended-oh-leuven-0-4-chelsea-women-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797472055/video/2026/12/16/261216_UWCL_OHL_CHELSEA_EXT_HLS.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7pGR795aMrdKhq7kWUec8B</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>UWCL Full Match: OH Leuven vs Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/uwcl-full-match-oh-leuven-vs-chelsea-women-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797472052/video/2026/12/16/FULL_OH_Leuven_vs_Chelsea_UWCL_2026-27.jpg"/>
+    <id>tag:chelseafc.com,2026:news:Y0u58Fe1svbOQs9lOKWUl</id>
     <published>2026-12-16T00:00:00Z</published>
     <updated>2026-12-16T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
@@ -87,32 +114,5 @@
     <published>2026-12-16T18:30:00Z</published>
     <updated>2026-12-16T18:30:00Z</updated>
     <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Super Frank – Out now! </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/super-frank-cfc-documentary-out-now"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797420534/video/2026/12/15/06265_CCS2627_WA_Super-Frank-Documentary_RGB_AW_Primary-Assets_Digital_Web_Lead-Image_Article-Body_1920x1080_V1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3nHujYkVxm4RokdOAg91NC</id>
-    <published>2026-12-16T17:00:00Z</published>
-    <updated>2026-12-16T17:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Super Frank | Only on CFC+</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/super-frank-cfc-original"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797420535/video/2026/12/15/06265_CCS2627_WA_Super-Frank-Documentary_RGB_AW_Primary-Assets_Digital_Social_16x9_1920x1080_Watch-Now_V1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1TNUinQ2Wvcyg9dzElWCqj</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Top 10 Christmas gifts for any Chelsea fan</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/top-10-christmas-gifts-for-any-chelsea-fan"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1794494202/editorial/news/2026/11/12/LOOK05_0611_PPP_F13.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3TuDdSAqbNtrjRWOKvdoib</id>
-    <published>2026-12-16T15:00:00Z</published>
-    <updated>2026-12-16T15:00:00Z</updated>
-    <summary>Article / On sale / date-source:article</summary>
   </entry>
 </feed>
