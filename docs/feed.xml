@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-17T18:00:00Z</updated>
+  <updated>2026-12-18T06:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea vs Aston Villa: Key statistics and facts</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797518167/editorial/news/2026/12/17/GettyImages-2264815975.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3JXQiT0E9PsYWOzGM1KyOn</id>
+    <published>2026-12-18T06:00:00Z</published>
+    <updated>2026-12-18T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Levi Colwill x Timothee Chalamet </title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/levi-colwill-x-timothee-chalamet-or-dune-promo"/>
@@ -102,15 +111,6 @@
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/lola-brown-as-a-chelsea-fan-it-means-everything-to-score-for-the-club"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797505010/editorial/news/2026/12/17/GettyImages-2310252779.jpg"/>
     <id>tag:chelseafc.com,2026:news:3mBPU1Sk8gJGvMF4OQWUHi</id>
-    <published>2026-12-17T15:00:00Z</published>
-    <updated>2026-12-17T15:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Back-to-back sell outs in Bottomless at the Bridge</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/back-to-back-sell-outs-in-bottomless-at-the-bridge"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797505293/editorial/venue/Hospo/Bottomless%20at%20the%20Bridge/Bottomless_at_the_Bridge_-_December_2026.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7s5Kutkp4ELahTlnicwNqt</id>
     <published>2026-12-17T15:00:00Z</published>
     <updated>2026-12-17T15:00:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
