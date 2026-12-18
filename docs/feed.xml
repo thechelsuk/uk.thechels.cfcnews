@@ -4,9 +4,72 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-18T06:00:00Z</updated>
+  <updated>2026-12-18T14:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Freddy Bernal on growing up at Cobham and lessons learned this season</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/freddy-bernal-on-growing-up-at-cobham-and-lessons-learned-this-season"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797597002/editorial/Academy/Under-21/CL2_7828-3473253_ekxa46S0.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6UW8Y1920zTSdiAUVmTYrl</id>
+    <published>2026-12-18T14:00:00Z</published>
+    <updated>2026-12-18T14:00:00Z</updated>
+    <summary>Article / Cobham Next Gen / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Women’s Champions League quarter-final draw revealed</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-champions-league-quarter-final-draw-revealed-202627"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797592132/editorial/news/2026/12/18/DSC05136.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4P1chz5m3uZDKrhw2dunzc</id>
+    <published>2026-12-18T12:30:00Z</published>
+    <updated>2026-12-18T12:30:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Emmanuel Ayinde signs professional contract</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/emmanuel-ayinde-signs-professional-contract"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797591798/editorial/Academy/CL1_3401_ah51jZEP.jpg"/>
+    <id>tag:chelseafc.com,2026:news:51jifUSARQfZwSckzsquhm</id>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <summary>Article / Men's U18s / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Under-18s vs Tottenham Hotspur: How to watch it live</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-under-18s-vs-tottenham-hotspur-how-to-watch-it-live"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797591747/editorial/Academy/HTW-Reggie.jpg"/>
+    <id>tag:chelseafc.com,2026:news:37KQRqQkHgAH13uEjdvvcv</id>
+    <published>2026-12-18T11:30:00Z</published>
+    <updated>2026-12-18T11:30:00Z</updated>
+    <summary>Article / Men's U18s / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Alonso: When Rogers and Palmer connect 'good things happen'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-when-rogers-and-palmer-connect-good-things-happen"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797526624/editorial/news/2026/12/17/DTW_3725.jpg"/>
+    <id>tag:chelseafc.com,2026:news:Q2PyXojUMbiMEmvEkreZB</id>
+    <published>2026-12-18T11:00:00Z</published>
+    <updated>2026-12-18T11:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Veerle Buurman wins prestigious award</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/veerle-buurman-wins-prestigious-award"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797586939/editorial/news/2026/12/18/buurman-dutch-award.jpg"/>
+    <id>tag:chelseafc.com,2026:news:20aAuDYj5hzEnS2jYoMssu</id>
+    <published>2026-12-18T10:40:00Z</published>
+    <updated>2026-12-18T10:40:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>PGA Division 1 report: Arsenal 1-3 Chelsea Women Under-18s</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/pga-division-1-report-arsenal-1-3-chelsea-women-under-18s"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797597133/editorial/news/2026/12/18/HL4_1982_vUqvcTb9.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2hgu4BxPQu6dkDWT5mu41s</id>
+    <published>2026-12-17T13:00:00Z</published>
+    <updated>2026-12-17T13:00:00Z</updated>
+    <summary>Article / Women's U18s / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea vs Aston Villa: Key statistics and facts</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics"/>
@@ -15,6 +78,24 @@
     <published>2026-12-18T06:00:00Z</published>
     <updated>2026-12-18T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>OTD: Chelsea take Norwich apart in style</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/otd-chelsea-take-norwich-apart-in-style"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1765900532/video/2025/12/16/norwich_otd_2004.jpg"/>
+    <id>tag:chelseafc.com,2026:news:716qATk9eLlsxq7njWTC4n</id>
+    <published>2025-12-16T00:00:00Z</published>
+    <updated>2025-12-16T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Final chance to donate to That's Proper Chels campaign at Monday's fixture</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/final-chance-to-donate-to-thats-proper-chels-campaign"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796038445/editorial/Foundation/Proper%20Chels/Proper_Chels_donation_point_2026.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4p1J6nUy5eWkbIlOoPb2dL</id>
+    <published>2026-12-18T10:00:00Z</published>
+    <updated>2026-12-18T10:00:00Z</updated>
+    <summary>Article / Foundation / date-source:article</summary>
   </entry>
   <entry>
     <title>Levi Colwill x Timothee Chalamet </title>
@@ -33,86 +114,5 @@
     <published>2026-12-17T18:00:00Z</published>
     <updated>2026-12-17T18:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Training gallery: Villa on the horizon</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-villa-on-the-horizon"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797529484/editorial/news/2026/12/17/Pedro_DTW_3568.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1IRuJIYI3US0UNeKZoZ0L2</id>
-    <published>2026-12-17T17:55:00Z</published>
-    <updated>2026-12-17T17:55:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Football hospitality: Club Chelsea packages now on sale for big cup clash</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/football-hospitality-club-chelsea-packages-now-on-sale-for-big-cup-clash"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797511870/editorial/match-reports/2026-27/Man%20Utd%20%28H%29/Palmer_vs_Man_United_-_Premier_League_-_October_2026.jpg"/>
-    <id>tag:chelseafc.com,2026:news:eji8UXYLD0b3HjpRJRrqz</id>
-    <published>2026-12-17T17:30:00Z</published>
-    <updated>2026-12-17T17:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Brighton &amp; Hove Albion vs Chelsea Women: How to watch, kick-off time, live stream info</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/brighton-and-hove-albion-vs-chelsea-women-how-to-watch-kick-off-time-live"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797444793/editorial/news/2026/12/16/GettyImages-2309913191.jpg"/>
-    <id>tag:chelseafc.com,2026:news:16rASF9PxMD6aIfHSUVxWd</id>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Colwill visits York Road Project to bring festive cheer ahead of Christmas</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/colwill-visits-york-road-project-to-bring-festive-cheer-ahead-of-christmas"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797506599/supporters-clubs/foundation/DAR_6909.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4DbiN36vQTLig1ACmsogo6</id>
-    <published>2026-12-17T16:45:00Z</published>
-    <updated>2026-12-17T16:45:00Z</updated>
-    <summary>Article / Foundation / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso on what Danny Welbeck brings to the Chelsea attack</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-what-danny-welbeck-brings-to-the-chelsea-attack"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797521959/editorial/news/2026/12/17/GettyImages-2308377385.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5hL5fURLh077UgHw2p0Yx5</id>
-    <published>2026-12-17T16:23:00Z</published>
-    <updated>2026-12-17T16:23:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Women's Champions League knockout phase draw: How to watch, dates, confirmed teams</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-champions-league-knockout-phase-draw-how-to-watch-dates-confirmed"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1697792173/editorial/women%27s-team/UWCL_Draw_Oct_2023.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2VKLg3pzYqrIA1kkHQNO4E</id>
-    <published>2026-12-17T15:40:00Z</published>
-    <updated>2026-12-17T15:40:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso Press Conference 🎙️</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/alonso-press-conference-pre-aston-villa-h-epl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797516754/video/2026/12/17/261217_Presser.jpg"/>
-    <id>tag:chelseafc.com,2026:news:VJMhrMN6rcliat0iuYi2A</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso confirms Chelsea team news for Aston Villa</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795697654/video/2026/11/26/261126-Presser_Clean.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6UzNJrwtLwX1fDSPudqdqq</id>
-    <published>2026-12-17T14:15:00Z</published>
-    <updated>2026-12-17T14:15:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Lola Brown: As a Chelsea fan, it means everything to score for the club</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/lola-brown-as-a-chelsea-fan-it-means-everything-to-score-for-the-club"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797505010/editorial/news/2026/12/17/GettyImages-2310252779.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3mBPU1Sk8gJGvMF4OQWUHi</id>
-    <published>2026-12-17T15:00:00Z</published>
-    <updated>2026-12-17T15:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
