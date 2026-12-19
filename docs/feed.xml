@@ -4,9 +4,63 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-19T11:45:00Z</updated>
+  <updated>2026-12-19T17:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Blues looking to continue fine Monday night record</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/blues-looking-to-continue-fine-monday-night-record"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797517291/editorial/news/2026/12/17/GettyImages-2291882123.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1IaP9G6fE1MkvadKc40Mce</id>
+    <published>2026-12-19T17:00:00Z</published>
+    <updated>2026-12-19T17:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Lexi Potter: 'We're in a good place!'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/lexi-potter-were-in-a-good-place"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797696514/editorial/news/2026/12/19/GettyImages-2310696689.jpg"/>
+    <id>tag:chelseafc.com,2026:news:T6s1AohdLZGOER0j7bK6c</id>
+    <published>2026-12-19T17:00:00Z</published>
+    <updated>2026-12-19T17:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Sonia Bompastor: We had to fight for Brighton win</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/sonia-bompastor-we-had-to-fight-for-brighton-win"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797696181/GettyImages-2310697565_1_qoju0l.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7sj7Pt2OFRHtqaNSBWG4M2</id>
+    <published>2026-12-19T16:00:00Z</published>
+    <updated>2026-12-19T16:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Marco Palestra: Team spirit key to Chelsea success</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/marco-palestra-team-spirit-key-to-chelsea-success"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1ki5ArY7E80ty3OaMiyyxi</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Match report: Brighton 1-2 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-brighton-1-2-chelsea-women-191226"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797690535/editorial/news/2026/12/19/GettyImages-2310683380.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1rKgLFfIJPaYjw5gO1TwtB</id>
+    <published>2026-12-19T14:40:00Z</published>
+    <updated>2026-12-19T14:40:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Under-18 Premier League report: Tottenham Hotspur 2-1 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/under-18-premier-league-report-tottenham-hotspur-2-1-chelsea"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797688996/editorial/Academy/Under-18/R1AD7809.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4ASk7IsPL2nIKa3ZSqdr2r</id>
+    <published>2026-12-19T14:00:00Z</published>
+    <updated>2026-12-19T14:00:00Z</updated>
+    <summary>Article / Men's U18s / date-source:article</summary>
+  </entry>
   <entry>
     <title>Confirmed Chelsea Women's line up vs Brighton &amp; Hove Albion</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-womens-line-up-vs-brighton-and-hove-albion"/>
@@ -15,6 +69,24 @@
     <published>2026-12-19T11:45:00Z</published>
     <updated>2026-12-19T11:45:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>U18 PL Full Match: Spurs U18 vs Chelsea U18</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/u18-pl-full-match-spurs-u18-vs-chelsea-u18-u18-premier-league-2026-27-19-12"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797691172/video/2026/12/19/FULL_MATCH.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6d7y41wllyY5F6qrGLU3Wm</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>U18 PL Highlights: Spurs U18 vs Chelsea U18</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/u18-pl-highlights-spurs-u18-vs-chelsea-u18-u18-premier-league-2026-27-19-12"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797687454/video/2026/12/19/HIGHLIGHTS.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5XzuuCRJmeUYn5IyhFW253</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
   </entry>
   <entry>
     <title>Alonso on why Romeo Lavia makes his team better and will keep improving</title>
@@ -42,77 +114,5 @@
     <published>2025-12-16T00:00:00Z</published>
     <updated>2025-12-16T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Bjorn feeling 'confident and clear' ahead of tough Brighton clash</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bjorn-feeling-confident-and-clear-ahead-of-tough-brighton-clash"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797606902/editorial/news/2026/12/18/GettyImages-2309913074.jpg"/>
-    <id>tag:chelseafc.com,2026:news:29ozNSELlTW8HKwOk1eXaL</id>
-    <published>2026-12-18T18:00:00Z</published>
-    <updated>2026-12-18T18:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Training gallery: Reece and Lauren James back on the pitch together</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-reece-and-lauren-james-back-on-the-pitch-together"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797615326/editorial/news/2026/12/18/HAT29886_EMonsbcM_16x9.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5ZElvQFTueaWnSnOO2JdHA</id>
-    <published>2026-12-18T17:30:00Z</published>
-    <updated>2026-12-18T17:30:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>FPL 2026/27: Chelsea Gameweek 16</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-16"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797610194/GettyImages-2309805420_1_wyju7q.jpg"/>
-    <id>tag:chelseafc.com,2026:news:64UbOyss5kmLeswj10D7cZ</id>
-    <published>2026-12-18T17:00:00Z</published>
-    <updated>2026-12-18T17:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Cobham Unseen: pre-Aston Villa (h)</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/cobham-unseen-pre-aston-villa-h-premier-league-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797610103/video/2026/12/18/261218_Cobham_Unseen1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3XUvQe8YeitUNJUo7Fnibz</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Key talking points from Bompastor's pre-Brighton press conference</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/key-talking-points-from-bompastors-pre-brighton-press-conference"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797609873/editorial/news/2026/12/18/HAT17261_Vz180pDI_copy.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3VoS7bZXU8nGTLHX1OjPyE</id>
-    <published>2026-12-18T16:10:00Z</published>
-    <updated>2026-12-18T16:10:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>The Famous CFC with Molson Coors is heading to Melbourne and Wise will be with us  </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/the-famous-cfc-with-molson-coors-is-heading-to-melbourne"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797433762/editorial/fans-and-flags/Fan%20engagement/The%20Famous%20CFC/Famous_CFC_Melbourne_-_Australia_announcement.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4rru4k0hnP269Ut7XCsf0V</id>
-    <published>2026-12-18T17:00:00Z</published>
-    <updated>2026-12-18T17:00:00Z</updated>
-    <summary>Article / Fans / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Bompastor Press Conference 🎙️</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/bompastor-press-conference-pre-brighton-women-a-wsl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797608539/video/2026/12/18/261218_Presser_Sonia.jpg"/>
-    <id>tag:chelseafc.com,2026:news:jl3Q32hFKlraonOitNfj5</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Gallery: Christmas kickaround with the kids!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/gallery-christmas-kickaround-with-the-kids"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797604452/editorial/news/2026/12/18/Welbeck_DAR_5400_2.jpg"/>
-    <id>tag:chelseafc.com,2026:news:76KG0yLTIG7XSyPbO13s1j</id>
-    <published>2026-12-18T15:00:00Z</published>
-    <updated>2026-12-18T15:00:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
   </entry>
 </feed>
