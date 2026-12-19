@@ -4,9 +4,27 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-19T07:00:00Z</updated>
+  <updated>2026-12-19T11:45:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Confirmed Chelsea Women's line up vs Brighton &amp; Hove Albion</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-womens-line-up-vs-brighton-and-hove-albion"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797678738/HAT20617_SeE7iELw_copy_nfj7i2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3jVsvJl3mQMr1lQ9z3WsRw</id>
+    <published>2026-12-19T11:45:00Z</published>
+    <updated>2026-12-19T11:45:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Alonso on why Romeo Lavia makes his team better and will keep improving</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-why-romeo-lavia-makes-his-team-better-and-will-keep-improving"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797533050/editorial/news/2026/12/17/DAZ_9476.jpg"/>
+    <id>tag:chelseafc.com,2026:news:79IRHf6l0hZf3PfKuzvDpy</id>
+    <published>2026-12-19T08:00:00Z</published>
+    <updated>2026-12-19T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Win a Cole Palmer signed shirt!</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/win-a-cole-palmer-signed-shirt-web"/>
@@ -96,23 +114,5 @@
     <published>2026-12-18T15:00:00Z</published>
     <updated>2026-12-18T15:00:00Z</updated>
     <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Women’s Super League ticket news: Manchester City away</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-manchester-city-away-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1580206416/editorial/news/2020/01a/manchester-city-academy-stadium-view.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1kHUY8J2Voewssbj7o6bYw</id>
-    <published>2026-12-18T16:00:00Z</published>
-    <updated>2026-12-18T16:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Bernal on life at Cobham</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/freddy-bernal-on-life-at-cobham-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797612417/video/2026/12/18/Screenshot_2026-12-18_at_16.46.34.png"/>
-    <id>tag:chelseafc.com,2026:news:7bQwEUkcGic2VhUqB6nhSl</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
