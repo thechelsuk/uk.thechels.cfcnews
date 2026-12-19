@@ -4,9 +4,27 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-18T18:00:00Z</updated>
+  <updated>2026-12-19T07:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Win a Cole Palmer signed shirt!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/win-a-cole-palmer-signed-shirt-web"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797599574/editorial/news/2026/12/19/DAR_4102_1.jpg"/>
+    <id>tag:chelseafc.com,2026:news:343lrP01a33yalznqUWP8X</id>
+    <published>2026-12-19T07:00:00Z</published>
+    <updated>2026-12-19T07:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>OTD: Poyet and Flo send Blues top</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/otd-poyet-and-flo-send-blues-top"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1765902267/video/2025/12/16/tottenham_otd_1997.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6GZlN9MB1gSck49ZYKGSbp</id>
+    <published>2025-12-16T00:00:00Z</published>
+    <updated>2025-12-16T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
   <entry>
     <title>Bjorn feeling 'confident and clear' ahead of tough Brighton clash</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/bjorn-feeling-confident-and-clear-ahead-of-tough-brighton-clash"/>
@@ -96,23 +114,5 @@
     <published>2026-12-18T00:00:00Z</published>
     <updated>2026-12-18T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Freddy Bernal on growing up at Cobham and lessons learned this season</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/freddy-bernal-on-growing-up-at-cobham-and-lessons-learned-this-season"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797597002/editorial/Academy/Under-21/CL2_7828-3473253_ekxa46S0.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6UW8Y1920zTSdiAUVmTYrl</id>
-    <published>2026-12-18T14:00:00Z</published>
-    <updated>2026-12-18T14:00:00Z</updated>
-    <summary>Article / Cobham Next Gen / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Women’s Champions League quarter-final draw revealed</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-champions-league-quarter-final-draw-revealed-202627"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797592132/editorial/news/2026/12/18/DSC05136.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4P1chz5m3uZDKrhw2dunzc</id>
-    <published>2026-12-18T12:30:00Z</published>
-    <updated>2026-12-18T12:30:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
