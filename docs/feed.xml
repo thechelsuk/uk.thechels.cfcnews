@@ -8,6 +8,15 @@
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
   <entry>
+    <title>WSL Highlights: Brighton Women 1-2 Chelsea Women</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/wsl-highlights-brighton-women-1-2-chelsea-women-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797704552/video/2026/12/19/HLs_Brighton_1-2_Chelsea_WSL_2026-27.jpg"/>
+    <id>tag:chelseafc.com,2026:news:78uwXu0N2igPDMSKarCEAi</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>Blues looking to continue fine Monday night record</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/blues-looking-to-continue-fine-monday-night-record"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797517291/editorial/news/2026/12/17/GettyImages-2291882123.jpg"/>
@@ -35,6 +44,15 @@
     <summary>Article / Women's Team / date-source:article</summary>
   </entry>
   <entry>
+    <title>Bompastor: 'It was a great advert for the WSL'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/sonia-bompastor-post-brighton-women-1-2-chelsea-wsl-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797702404/video/2026/12/19/16x9_Bompastor_post-Brighton_1-2_Chelsea_WSL_2026-27.jpg"/>
+    <id>tag:chelseafc.com,2026:news:bQOoUKdjSB7xISomUmI6r</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>Marco Palestra: Team spirit key to Chelsea success</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/marco-palestra-team-spirit-key-to-chelsea-success"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg"/>
@@ -42,6 +60,15 @@
     <published>2026-12-19T15:00:00Z</published>
     <updated>2026-12-19T15:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Cuthbert: 'It was a great team effort'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/erin-cuthbert-post-brighton-women-1-2-chelsea-wsl-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797701411/video/2026/12/19/16x9_Cuthbert_post-Brighton_1-2_Chelsea_WSL_2026-27.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7qfffBhvgyQ3CqupZJOFLo</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
   </entry>
   <entry>
     <title>Match report: Brighton 1-2 Chelsea</title>
@@ -86,33 +113,6 @@
     <id>tag:chelseafc.com,2026:news:5XzuuCRJmeUYn5IyhFW253</id>
     <published>2026-12-19T00:00:00Z</published>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Alonso on why Romeo Lavia makes his team better and will keep improving</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-why-romeo-lavia-makes-his-team-better-and-will-keep-improving"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797533050/editorial/news/2026/12/17/DAZ_9476.jpg"/>
-    <id>tag:chelseafc.com,2026:news:79IRHf6l0hZf3PfKuzvDpy</id>
-    <published>2026-12-19T08:00:00Z</published>
-    <updated>2026-12-19T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Win a Cole Palmer signed shirt!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/win-a-cole-palmer-signed-shirt-web"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797599574/editorial/news/2026/12/19/DAR_4102_1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:343lrP01a33yalznqUWP8X</id>
-    <published>2026-12-19T07:00:00Z</published>
-    <updated>2026-12-19T07:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>OTD: Poyet and Flo send Blues top</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/otd-poyet-and-flo-send-blues-top"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1765902267/video/2025/12/16/tottenham_otd_1997.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6GZlN9MB1gSck49ZYKGSbp</id>
-    <published>2025-12-16T00:00:00Z</published>
-    <updated>2025-12-16T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
