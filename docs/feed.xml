@@ -4,9 +4,72 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-20T08:00:00Z</updated>
+  <updated>2026-12-20T14:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Moises Caicedo's message to Chelsea fans ahead of final home game of 2026</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/moises-caicedos-message-to-chelsea-fans-ahead-of-final-home-game-of-2026"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797506000/editorial/news/2026/12/17/GettyImages-2308378474.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3USTgBazRvGP3WWG81hVBz</id>
+    <published>2026-12-20T14:00:00Z</published>
+    <updated>2026-12-20T14:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Match gallery: The best from our trip to Brighton</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/match-gallery-the-best-from-our-trip-to-brighton"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797767295/editorial/news/2026/12/20/GettyImages-2310677317.jpg"/>
+    <id>tag:chelseafc.com,2026:news:77CkahAP8mZdEcDCtTGMCD</id>
+    <published>2026-12-20T13:00:00Z</published>
+    <updated>2026-12-20T13:00:00Z</updated>
+    <summary>Gallery / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Lampard's best Chelsea goal - as voted for by you! </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/lampards-best-chelsea-goal-as-voted-for-by-you"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797765852/editorial/news/2026/12/20/lampard-nou-camp-barcelona-goal-2006.jpg"/>
+    <id>tag:chelseafc.com,2026:news:57M6YwUQxcBVQap4R5r3Mh</id>
+    <published>2026-12-20T12:00:00Z</published>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Cobham Next Gen vs Leicester City U21: How to watch it live</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-cobham-next-gen-vs-leicester-city-u21-how-to-watch-it-live"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797667004/editorial/Academy/TD1_4011_W4hVBnqD_58muj2W2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:71QKDwtRiJkvlSu9DsiiIF</id>
+    <published>2026-12-20T11:00:00Z</published>
+    <updated>2026-12-20T11:00:00Z</updated>
+    <summary>Article / Cobham Next Gen / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Star of the Match against Brighton revealed!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-star-of-the-match-against-brighton-revealed"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797761482/editorial/news/2026/12/20/GettyImages-2310696509.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4OEeL1nMA4C2Y84jA6W7yh</id>
+    <published>2026-12-20T10:40:00Z</published>
+    <updated>2026-12-20T10:40:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Sonia Bompastor explains key second-half change in Chelsea win</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/sonia-bompastor-explains-key-second-half-change-in-chelsea-win"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797757874/editorial/news/2026/12/20/bompastor-brighton-away.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4gR3ZPgXP8CFp1h40LRb36</id>
+    <published>2026-12-20T10:00:00Z</published>
+    <updated>2026-12-20T10:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Isaac Badu signs professional contract</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/isaac-badu-signs-professional-contract"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797591786/editorial/Academy/CL1_3324_iPHwtuX9.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2i3iEJ3nXPcCVMXCapbh0e</id>
+    <published>2026-12-20T09:20:00Z</published>
+    <updated>2026-12-20T09:20:00Z</updated>
+    <summary>Article / Men's U18s / date-source:article</summary>
+  </entry>
   <entry>
     <title>Alonso on adapting to face unique Villa challenge</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-adapting-to-face-unique-villa-challenge"/>
@@ -51,68 +114,5 @@
     <published>2026-12-19T00:00:00Z</published>
     <updated>2026-12-19T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Blues looking to continue fine Monday night record</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/blues-looking-to-continue-fine-monday-night-record"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797517291/editorial/news/2026/12/17/GettyImages-2291882123.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1IaP9G6fE1MkvadKc40Mce</id>
-    <published>2026-12-19T17:00:00Z</published>
-    <updated>2026-12-19T17:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Lexi Potter: 'We're in a good place!'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/lexi-potter-were-in-a-good-place"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797696514/editorial/news/2026/12/19/GettyImages-2310696689.jpg"/>
-    <id>tag:chelseafc.com,2026:news:T6s1AohdLZGOER0j7bK6c</id>
-    <published>2026-12-19T17:00:00Z</published>
-    <updated>2026-12-19T17:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Sonia Bompastor: We had to fight for Brighton win</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/sonia-bompastor-we-had-to-fight-for-brighton-win"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797696181/GettyImages-2310697565_1_qoju0l.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7sj7Pt2OFRHtqaNSBWG4M2</id>
-    <published>2026-12-19T16:00:00Z</published>
-    <updated>2026-12-19T16:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Bompastor: 'It was a great advert for the WSL'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/sonia-bompastor-post-brighton-women-1-2-chelsea-wsl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797702404/video/2026/12/19/16x9_Bompastor_post-Brighton_1-2_Chelsea_WSL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:bQOoUKdjSB7xISomUmI6r</id>
-    <published>2026-12-19T00:00:00Z</published>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Marco Palestra: Team spirit key to Chelsea success</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/marco-palestra-team-spirit-key-to-chelsea-success"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797504928/editorial/news/2026/12/17/GettyImages-2301808309.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1ki5ArY7E80ty3OaMiyyxi</id>
-    <published>2026-12-19T15:00:00Z</published>
-    <updated>2026-12-19T15:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Cuthbert: 'It was a great team effort'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/erin-cuthbert-post-brighton-women-1-2-chelsea-wsl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797701411/video/2026/12/19/16x9_Cuthbert_post-Brighton_1-2_Chelsea_WSL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7qfffBhvgyQ3CqupZJOFLo</id>
-    <published>2026-12-19T00:00:00Z</published>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Match report: Brighton 1-2 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-brighton-1-2-chelsea-women-191226"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797690535/editorial/news/2026/12/19/GettyImages-2310683380.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1rKgLFfIJPaYjw5gO1TwtB</id>
-    <published>2026-12-19T14:40:00Z</published>
-    <updated>2026-12-19T14:40:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
