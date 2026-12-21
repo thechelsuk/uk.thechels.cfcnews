@@ -4,9 +4,45 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-20T22:30:00Z</updated>
+  <updated>2026-12-21T08:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea Diary: Christmas at Chelsea!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-diary-christmas-at-chelsea"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797791884/editorial/news/2026/12/20/GettyImages-2253332352.jpg"/>
+    <id>tag:chelseafc.com,2026:news:c84GTQCAQwgymVgdhPPoi</id>
+    <published>2026-12-21T08:00:00Z</published>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea vs Aston Villa | It runs in the family</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/hype-pre-aston-villa-h-premier-league-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797613931/video/2026/12/18/SEQ_-_16x9.00_27_36_15.Still007.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5zOJWq3L0HjW22Sq7k92YQ</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Acheampong on making his mark at Chelsea in programme exclusive</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/acheampong-on-making-his-mark-at-chelsea-in-programme-exclusive"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797522838/editorial/news/2026/12/17/cover_website_astonvilla_1.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6mQGD98UhemV2Ap9fEETcy</id>
+    <published>2026-12-21T06:30:00Z</published>
+    <updated>2026-12-21T06:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>OTD: Zola turns Hammers defence inside out</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/gianfranco-zola-top-goals-vs.-west-ham"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1765901286/video/2025/12/16/zola_1996_v_west_ham.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5yVgawNzRV1Hq0uTDSdWLj</id>
+    <published>2025-12-16T00:00:00Z</published>
+    <updated>2025-12-16T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
   <entry>
     <title>Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-provides-update-on-reece-james-jamie-gittens-and-jorrel-hato"/>
@@ -78,41 +114,5 @@
     <published>2026-12-20T10:00:00Z</published>
     <updated>2026-12-20T10:00:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Isaac Badu signs professional contract</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/isaac-badu-signs-professional-contract"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797591786/editorial/Academy/CL1_3324_iPHwtuX9.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2i3iEJ3nXPcCVMXCapbh0e</id>
-    <published>2026-12-20T09:20:00Z</published>
-    <updated>2026-12-20T09:20:00Z</updated>
-    <summary>Article / Men's U18s / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso on adapting to face unique Villa challenge</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-adapting-to-face-unique-villa-challenge"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797593408/editorial/news/2026/12/18/DTW_7192.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1phvSTy4rTPdpV8yXHLms1</id>
-    <published>2026-12-20T08:00:00Z</published>
-    <updated>2026-12-20T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Erin Cuthbert: Brighton win will be important at the end of the season</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/erin-cuthbert-brighton-win-will-be-important-at-the-end-of-the-season"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797700259/editorial/news/2026/12/19/GettyImages-2310696352.jpg"/>
-    <id>tag:chelseafc.com,2026:news:42BnAkZzFYqD0HddGovEaU</id>
-    <published>2026-12-20T06:00:00Z</published>
-    <updated>2026-12-20T06:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>OTD: The Blues thrash the Owls</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/otd-the-blues-thrash-the-owls"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1765901078/video/2025/12/16/sheffield_wednesday_1997.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4LOJqK7acU50UM89GE24BV</id>
-    <published>2025-12-16T00:00:00Z</published>
-    <updated>2025-12-16T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
