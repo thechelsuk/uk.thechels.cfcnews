@@ -4,9 +4,45 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-21T17:00:00Z</updated>
+  <updated>2026-12-21T23:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Xabi Alonso : 'It was not meant to be' </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-aston-villa-reaction-it-was-not-meant-to-be"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891976/editorial/match-reports/2026-27/Aston%20Villa%20%28h%29/Xabi_Alonso_Chelsea_v_Aston_Villa.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3mMu7YcBGSBQa5j50waPAG</id>
+    <published>2026-12-21T23:00:00Z</published>
+    <updated>2026-12-21T23:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Match report: Chelsea 0-2 Aston Villa</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-chelsea-0-2-aston-villa"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797892507/editorial/match-reports/2026-27/Aston%20Villa%20%28h%29/Morgan_Rogers_battles_against_Aston_Villa.jpg"/>
+    <id>tag:chelseafc.com,2026:news:79IaBYWjxWAiRwPN3bgoEm</id>
+    <published>2026-12-21T22:05:00Z</published>
+    <updated>2026-12-21T22:05:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Xabi Alonso on Joao Pedro's return and why Cole Palmer doesn't start</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedros-return-and-why-cole-palmer-doesnt-start"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797880702/editorial/match-reports/2026-27/Villa%20home/DAR_6964-3560928_2BElEDbi.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1WiBkxbGctwnxGelydO9h0</id>
+    <published>2026-12-21T19:15:00Z</published>
+    <updated>2026-12-21T19:15:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Confirmed Chelsea line up vs Aston Villa</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797878326/editorial/news/2026/12/21/Chelsea_shirts_vs_Villa.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6C8c2cPWqWKSoPBjo7OoYH</id>
+    <published>2026-12-21T18:45:00Z</published>
+    <updated>2026-12-21T18:45:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>WNL Cup report: Bridgwater United Women 0-4 Chelsea Women's Under-18s</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/wnl-cup-report-bridgwater-united-women-0-4-chelsea-womens-under-18s"/>
@@ -53,6 +89,15 @@
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
   <entry>
+    <title>PL2 Highlights: Leicester U21 vs Cobham Next Gen</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-highlights-leicester-u21-vs-cobham-next-gen-u21-premier-league-2026-27-"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797890040/video/2026/12/21/HIGHLIGHTS_LCI_CNG_U21.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3uME6BmblGdzExxQuIIv30</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>FA Youth Cup ticket news: Solihull Moors at home</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fa-youth-cup-ticket-news-solihull-moors-at-home"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796204546/editorial/news/2026/12/02/FA_Youth_Cup_trophy.jpg"/>
@@ -68,51 +113,6 @@
     <id>tag:chelseafc.com,2026:news:4nqKdH77ZU6ydI7NLqwdxk</id>
     <published>2026-12-21T08:00:00Z</published>
     <updated>2026-12-21T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea Diary: Christmas at Chelsea!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-diary-christmas-at-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797791884/editorial/news/2026/12/20/GettyImages-2253332352.jpg"/>
-    <id>tag:chelseafc.com,2026:news:c84GTQCAQwgymVgdhPPoi</id>
-    <published>2026-12-21T08:00:00Z</published>
-    <updated>2026-12-21T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea vs Aston Villa | It runs in the family</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/hype-pre-aston-villa-h-premier-league-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797613931/video/2026/12/18/SEQ_-_16x9.00_27_36_15.Still007.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5zOJWq3L0HjW22Sq7k92YQ</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Acheampong on making his mark at Chelsea in programme exclusive</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/acheampong-on-making-his-mark-at-chelsea-in-programme-exclusive"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797522838/editorial/news/2026/12/17/cover_website_astonvilla_1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6mQGD98UhemV2Ap9fEETcy</id>
-    <published>2026-12-21T06:30:00Z</published>
-    <updated>2026-12-21T06:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>OTD: Zola turns Hammers defence inside out</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/gianfranco-zola-top-goals-vs.-west-ham"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1765901286/video/2025/12/16/zola_1996_v_west_ham.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5yVgawNzRV1Hq0uTDSdWLj</id>
-    <published>2025-12-16T00:00:00Z</published>
-    <updated>2025-12-16T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-provides-update-on-reece-james-jamie-gittens-and-jorrel-hato"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg"/>
-    <id>tag:chelseafc.com,2026:news:720vTO1xaZtV9oEhYuJIUx</id>
-    <published>2026-12-20T22:30:00Z</published>
-    <updated>2026-12-20T22:30:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
