@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-20T17:00:00Z</updated>
+  <updated>2026-12-20T22:30:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Alonso provides update on Reece James, Jamie Gittens and Jorrel Hato</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-provides-update-on-reece-james-jamie-gittens-and-jorrel-hato"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797790187/editorial/news/2026/12/20/reece-james-training-dec-26.jpg"/>
+    <id>tag:chelseafc.com,2026:news:720vTO1xaZtV9oEhYuJIUx</id>
+    <published>2026-12-20T22:30:00Z</published>
+    <updated>2026-12-20T22:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea’s best moments against Aston Villa at Stamford Bridge</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-best-moments-against-aston-villa-at-stamford-bridge"/>
@@ -104,15 +113,6 @@
     <id>tag:chelseafc.com,2026:news:4LOJqK7acU50UM89GE24BV</id>
     <published>2025-12-16T00:00:00Z</published>
     <updated>2025-12-16T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>WSL Highlights: Brighton Women 1-2 Chelsea Women</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/wsl-highlights-brighton-women-1-2-chelsea-women-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797704552/video/2026/12/19/HLs_Brighton_1-2_Chelsea_WSL_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:78uwXu0N2igPDMSKarCEAi</id>
-    <published>2026-12-19T00:00:00Z</published>
-    <updated>2026-12-19T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
