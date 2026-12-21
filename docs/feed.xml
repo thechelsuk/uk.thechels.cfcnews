@@ -4,9 +4,72 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-21T08:00:00Z</updated>
+  <updated>2026-12-21T17:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>WNL Cup report: Bridgwater United Women 0-4 Chelsea Women's Under-18s</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/wnl-cup-report-bridgwater-united-women-0-4-chelsea-womens-under-18s"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797867677/editorial/news/2026/12/21/Jahmya_Putman_2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4nPIvcSeRz1ObwbcfRuyNc</id>
+    <published>2026-12-21T17:00:00Z</published>
+    <updated>2026-12-21T17:00:00Z</updated>
+    <summary>Article / Women's U18s / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Veerle Buurman explains why she 'needed to stay' at Chelsea after signing new contract</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/veerle-buurman-why-she-needed-to-stay-at-chelsea-new-contract"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797787763/editorial/news/2026/12/20/HAT15107_qiuxivyS.jpg"/>
+    <id>tag:chelseafc.com,2026:news:36R9pdJvuPRcFXnX47NJF6</id>
+    <published>2026-12-21T13:30:00Z</published>
+    <updated>2026-12-21T13:30:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Veerle Buurman signs new Chelsea contract!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/veerle-buurman-signs-new-chelsea-contract"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797846521/restricted/2026/Veerle%20Buurman/Veerle_Buurman_new_contract.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5btEk7DQ3V18qJyvv5K20n</id>
+    <published>2026-12-21T13:30:00Z</published>
+    <updated>2026-12-21T13:30:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Buurman extends her chapter at Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/veerle-buurman-signs-new-chelsea-contract-or-hero-16x9"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797851337/video/2026/12/21/BuurmanExtends_Thumbnail.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6uo5J1RYL86cKP0mKnn6VM</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Xabi Alonso on Chelsea's set-piece progress</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-chelseas-set-piece-progress"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797792061/editorial/news/2026/12/20/alonso-macphee-training-cobham.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7GOrTaCKAWR7o2rmk8BKFw</id>
+    <published>2026-12-21T11:00:00Z</published>
+    <updated>2026-12-21T11:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>FA Youth Cup ticket news: Solihull Moors at home</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fa-youth-cup-ticket-news-solihull-moors-at-home"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796204546/editorial/news/2026/12/02/FA_Youth_Cup_trophy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6OkTzKLSnEvEp9cBEiGdtD</id>
+    <published>2026-12-21T14:00:00Z</published>
+    <updated>2026-12-21T14:00:00Z</updated>
+    <summary>Article / Men's U18s / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea vs Aston Villa: All you need to know</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-all-you-need-to-know-26-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797607249/editorial/news/2026/12/18/GettyImages-2307886305.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4nqKdH77ZU6ydI7NLqwdxk</id>
+    <published>2026-12-21T08:00:00Z</published>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea Diary: Christmas at Chelsea!</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-diary-christmas-at-chelsea"/>
@@ -51,68 +114,5 @@
     <published>2026-12-20T22:30:00Z</published>
     <updated>2026-12-20T22:30:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea’s best moments against Aston Villa at Stamford Bridge</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-best-moments-against-aston-villa-at-stamford-bridge"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1766401804/editorial/news/2025/12/22/chelsea-8-villa-0-scoreboard.jpg"/>
-    <id>tag:chelseafc.com,2026:news:59d94IgOYHc3pWLbI8ZAqz</id>
-    <published>2026-12-20T17:00:00Z</published>
-    <updated>2026-12-20T17:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Moises Caicedo's message to Chelsea fans ahead of final home game of 2026</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/moises-caicedos-message-to-chelsea-fans-ahead-of-final-home-game-of-2026"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797506000/editorial/news/2026/12/17/GettyImages-2308378474.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3USTgBazRvGP3WWG81hVBz</id>
-    <published>2026-12-20T14:00:00Z</published>
-    <updated>2026-12-20T14:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Match gallery: The best from our trip to Brighton</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/match-gallery-the-best-from-our-trip-to-brighton"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797767295/editorial/news/2026/12/20/GettyImages-2310677317.jpg"/>
-    <id>tag:chelseafc.com,2026:news:77CkahAP8mZdEcDCtTGMCD</id>
-    <published>2026-12-20T13:00:00Z</published>
-    <updated>2026-12-20T13:00:00Z</updated>
-    <summary>Gallery / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Lampard's best Chelsea goal - as voted for by you! </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/lampards-best-chelsea-goal-as-voted-for-by-you"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797765852/editorial/news/2026/12/20/lampard-nou-camp-barcelona-goal-2006.jpg"/>
-    <id>tag:chelseafc.com,2026:news:57M6YwUQxcBVQap4R5r3Mh</id>
-    <published>2026-12-20T12:00:00Z</published>
-    <updated>2026-12-20T12:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea Cobham Next Gen vs Leicester City U21: How to watch it live</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-cobham-next-gen-vs-leicester-city-u21-how-to-watch-it-live"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797667004/editorial/Academy/TD1_4011_W4hVBnqD_58muj2W2.jpg"/>
-    <id>tag:chelseafc.com,2026:news:71QKDwtRiJkvlSu9DsiiIF</id>
-    <published>2026-12-20T11:00:00Z</published>
-    <updated>2026-12-20T11:00:00Z</updated>
-    <summary>Article / Cobham Next Gen / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea Star of the Match against Brighton revealed!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-star-of-the-match-against-brighton-revealed"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797761482/editorial/news/2026/12/20/GettyImages-2310696509.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4OEeL1nMA4C2Y84jA6W7yh</id>
-    <published>2026-12-20T10:40:00Z</published>
-    <updated>2026-12-20T10:40:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Sonia Bompastor explains key second-half change in Chelsea win</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/sonia-bompastor-explains-key-second-half-change-in-chelsea-win"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797757874/editorial/news/2026/12/20/bompastor-brighton-away.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4gR3ZPgXP8CFp1h40LRb36</id>
-    <published>2026-12-20T10:00:00Z</published>
-    <updated>2026-12-20T10:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
