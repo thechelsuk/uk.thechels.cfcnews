@@ -8,7 +8,7 @@
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
   <entry>
-    <title>Xabi Alonso : 'It was not meant to be' </title>
+    <title>Xabi Alonso : 'It was not meant to be'</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-aston-villa-reaction-it-was-not-meant-to-be"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891976/editorial/match-reports/2026-27/Aston%20Villa%20%28h%29/Xabi_Alonso_Chelsea_v_Aston_Villa.jpg"/>
     <id>tag:chelseafc.com,2026:news:3mMu7YcBGSBQa5j50waPAG</id>
@@ -24,6 +24,15 @@
     <published>2026-12-21T22:05:00Z</published>
     <updated>2026-12-21T22:05:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Premier League 2 report: Leicester City U21 2-1 Cobham Next Gen</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/premier-league-2-report-leicester-city-u21-2-1-cobham-next-gen"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797892187/editorial/Academy/LEICESTER-HEADER.jpg"/>
+    <id>tag:chelseafc.com,2026:news:q24ZarIlo3bFZnKx7vJfU</id>
+    <published>2026-12-21T21:15:00Z</published>
+    <updated>2026-12-21T21:15:00Z</updated>
+    <summary>Article / Cobham Next Gen / date-source:article</summary>
   </entry>
   <entry>
     <title>Xabi Alonso on Joao Pedro's return and why Cole Palmer doesn't start</title>
@@ -89,6 +98,15 @@
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
   <entry>
+    <title>PL2 Full Match: Leicester U21 vs Cobham Next Gen</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-full-match-leicester-u21-vs-cobham-next-gen-u21-premier-league-2026-27-"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797890040/video/2026/12/21/FULL_MATCH_LCI_CNG_U21.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4L5JOXJrA8wkvhKY9huk5S</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>PL2 Highlights: Leicester U21 vs Cobham Next Gen</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-highlights-leicester-u21-vs-cobham-next-gen-u21-premier-league-2026-27-"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797890040/video/2026/12/21/HIGHLIGHTS_LCI_CNG_U21.jpg"/>
@@ -96,23 +114,5 @@
     <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>FA Youth Cup ticket news: Solihull Moors at home</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fa-youth-cup-ticket-news-solihull-moors-at-home"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796204546/editorial/news/2026/12/02/FA_Youth_Cup_trophy.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6OkTzKLSnEvEp9cBEiGdtD</id>
-    <published>2026-12-21T14:00:00Z</published>
-    <updated>2026-12-21T14:00:00Z</updated>
-    <summary>Article / Men's U18s / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea vs Aston Villa: All you need to know</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-all-you-need-to-know-26-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797607249/editorial/news/2026/12/18/GettyImages-2307886305.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4nqKdH77ZU6ydI7NLqwdxk</id>
-    <published>2026-12-21T08:00:00Z</published>
-    <updated>2026-12-21T08:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
