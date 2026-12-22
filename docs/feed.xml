@@ -4,11 +4,83 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-21T23:00:00Z</updated>
+  <updated>2026-12-22T11:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
   <entry>
-    <title>Xabi Alonso : 'It was not meant to be'</title>
+    <title>Alonso on Joao Pedro’s return and what will get him in ‘better shape’</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-joao-pedros-return-and-what-will-get-him-in-better-shape"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891977/editorial/match-reports/2026-27/Aston%20Villa%20%28h%29/Xabi_Alonso_Chelsea_Aston_Villa.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5LsBz4fAwjO1eV7kAQZ3Ky</id>
+    <published>2026-12-22T11:00:00Z</published>
+    <updated>2026-12-22T11:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Veerle Buurman on the pivotal role family has played in her Chelsea success</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/veerle-buurman-on-the-pivotal-role-family-has-played-in-her-chelsea-success"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797852468/editorial/news/2026/12/21/HAT14511_atyzc04B.jpg"/>
+    <id>tag:chelseafc.com,2026:news:xolIyyZZRJ5q1SK3Xxjm5</id>
+    <published>2026-12-22T08:00:00Z</published>
+    <updated>2026-12-22T08:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Colwill: We trust ourselves to bounce back</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/colwill-we-trust-ourselves-to-bounce-back"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797896639/editorial/match-reports/2026-27/Villa%20home/GettyImages-2311094160.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7lhABUuneceBZyeExMfJa9</id>
+    <published>2026-12-22T06:00:00Z</published>
+    <updated>2026-12-22T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Give more Chelsea this Christmas with Official Membership</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/give-more-chelsea-this-christmas-with-official-membership"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796746185/editorial/tickets%20and%20memberships/Memberships%202026-27/Memberships_Christmas_Campaign_2026.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7ouuhgya22byKg2784Fvga</id>
+    <published>2026-12-22T10:00:00Z</published>
+    <updated>2026-12-22T10:00:00Z</updated>
+    <summary>Article / Membership / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Supporters’ Cup brings unity through faith</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/supporters-cup-brings-unity-through-faith"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797933275/editorial/supporter%20liaison/Muslim%20Supporters%20Group/Muslim_supporters_tournament_2026_a.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1FQTuhWpkgSxgM7Oz87GVq</id>
+    <published>2026-12-22T10:30:00Z</published>
+    <updated>2026-12-22T10:30:00Z</updated>
+    <summary>Article / Fans / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>PL Highlights: Chelsea 0-2 Aston Villa</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-highlights-chelsea-0-2-aston-villa-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891838/video/2026/12/21/HIGHLIGHTS.png"/>
+    <id>tag:chelseafc.com,2026:news:3wvjsupuIL8yz6rMWlWZbn</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>PL Extended: Chelsea 0-2 Aston Villa</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-chelsea-0-2-aston-villa-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891768/video/2026/12/21/EXTENDED.png"/>
+    <id>tag:chelseafc.com,2026:news:3d6u27DjiKWBltvAnBD4Dq</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>'We were punished hard'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/xabi-alonso-post-aston-villa-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797895362/video/2026/12/21/REACTIONS.png"/>
+    <id>tag:chelseafc.com,2026:news:2Qkt6cAyeA2CORpn0SvAeO</id>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Xabi Alonso: 'It was not meant to be'</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-aston-villa-reaction-it-was-not-meant-to-be"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891976/editorial/match-reports/2026-27/Aston%20Villa%20%28h%29/Xabi_Alonso_Chelsea_v_Aston_Villa.jpg"/>
     <id>tag:chelseafc.com,2026:news:3mMu7YcBGSBQa5j50waPAG</id>
@@ -35,82 +107,10 @@
     <summary>Article / Cobham Next Gen / date-source:article</summary>
   </entry>
   <entry>
-    <title>Xabi Alonso on Joao Pedro's return and why Cole Palmer doesn't start</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedros-return-and-why-cole-palmer-doesnt-start"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797880702/editorial/match-reports/2026-27/Villa%20home/DAR_6964-3560928_2BElEDbi.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1WiBkxbGctwnxGelydO9h0</id>
-    <published>2026-12-21T19:15:00Z</published>
-    <updated>2026-12-21T19:15:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Confirmed Chelsea line up vs Aston Villa</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797878326/editorial/news/2026/12/21/Chelsea_shirts_vs_Villa.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6C8c2cPWqWKSoPBjo7OoYH</id>
-    <published>2026-12-21T18:45:00Z</published>
-    <updated>2026-12-21T18:45:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>WNL Cup report: Bridgwater United Women 0-4 Chelsea Women's Under-18s</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/wnl-cup-report-bridgwater-united-women-0-4-chelsea-womens-under-18s"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797867677/editorial/news/2026/12/21/Jahmya_Putman_2.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4nPIvcSeRz1ObwbcfRuyNc</id>
-    <published>2026-12-21T17:00:00Z</published>
-    <updated>2026-12-21T17:00:00Z</updated>
-    <summary>Article / Women's U18s / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Veerle Buurman explains why she 'needed to stay' at Chelsea after signing new contract</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/veerle-buurman-why-she-needed-to-stay-at-chelsea-new-contract"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797787763/editorial/news/2026/12/20/HAT15107_qiuxivyS.jpg"/>
-    <id>tag:chelseafc.com,2026:news:36R9pdJvuPRcFXnX47NJF6</id>
-    <published>2026-12-21T13:30:00Z</published>
-    <updated>2026-12-21T13:30:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Veerle Buurman signs new Chelsea contract!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/veerle-buurman-signs-new-chelsea-contract"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797846521/restricted/2026/Veerle%20Buurman/Veerle_Buurman_new_contract.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5btEk7DQ3V18qJyvv5K20n</id>
-    <published>2026-12-21T13:30:00Z</published>
-    <updated>2026-12-21T13:30:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Buurman extends her chapter at Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/veerle-buurman-signs-new-chelsea-contract-or-hero-16x9"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797851337/video/2026/12/21/BuurmanExtends_Thumbnail.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6uo5J1RYL86cKP0mKnn6VM</id>
-    <published>2026-12-21T00:00:00Z</published>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso on Chelsea's set-piece progress</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-chelseas-set-piece-progress"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797792061/editorial/news/2026/12/20/alonso-macphee-training-cobham.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7GOrTaCKAWR7o2rmk8BKFw</id>
-    <published>2026-12-21T11:00:00Z</published>
-    <updated>2026-12-21T11:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>PL2 Full Match: Leicester U21 vs Cobham Next Gen</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-full-match-leicester-u21-vs-cobham-next-gen-u21-premier-league-2026-27-"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797890040/video/2026/12/21/FULL_MATCH_LCI_CNG_U21.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4L5JOXJrA8wkvhKY9huk5S</id>
-    <published>2026-12-21T00:00:00Z</published>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>PL2 Highlights: Leicester U21 vs Cobham Next Gen</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl2-highlights-leicester-u21-vs-cobham-next-gen-u21-premier-league-2026-27-"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797890040/video/2026/12/21/HIGHLIGHTS_LCI_CNG_U21.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3uME6BmblGdzExxQuIIv30</id>
+    <title>Full Match: Chelsea vs Aston Villa</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-chelsea-vs-aston-villa-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797891768/video/2026/12/21/FULL_MATCH.png"/>
+    <id>tag:chelseafc.com,2026:news:6CgPmgyEPtEZHPKenzQdtq</id>
     <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
