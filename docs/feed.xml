@@ -4,9 +4,27 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-23T17:00:00Z</updated>
+  <updated>2026-12-23T19:49:40Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea stars bring Christmas cheer to hospitals</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/chelsea-stars-visit-hospitals-for-christmas"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797954793/video/2026/12/22/CFC-foundation_xmasvisits.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1CMBZgTtdA5dSU6lERAG8p</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Training gallery: Focus turns to Coventry</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-focus-turns-to-coventry"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798046797/editorial/news/2026/12/23/DTW_0096.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5N4NyJMQgjTPugoMylBaHg</id>
+    <published>2026-12-23T19:49:40Z</published>
+    <updated>2026-12-23T19:49:40Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Alonso: Chelsea ready to move forward as Coventry await</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-chelsea-ready-to-move-forward-as-coventry-await"/>
@@ -26,7 +44,7 @@
     <summary>Article / On sale / date-source:article</summary>
   </entry>
   <entry>
-    <title>Alonso Press Conference 🎙️</title>
+    <title>Alonso press conference 🎙️</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/alonso-press-conference-pre-coventry-a-pl-2026-27"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798036421/video/2026/12/23/261223_Presser_thumbnail.jpg"/>
     <id>tag:chelseafc.com,2026:news:eq5eLcWXxxXmNWY7s5nNF</id>
@@ -95,24 +113,6 @@
     <id>tag:chelseafc.com,2026:news:1LPWB4CxM7zcxnnGZLV4x8</id>
     <published>2026-12-23T09:00:00Z</published>
     <updated>2026-12-23T09:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Made in Cobham: Isaac Badu</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/made-in-cobham-isaac-badu"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797866872/editorial/Academy/CL1_3111_p7NSCr70_2.jpg"/>
-    <id>tag:chelseafc.com,2026:news:651p08WAeybn6bB3cpM1xC</id>
-    <published>2026-12-23T08:15:00Z</published>
-    <updated>2026-12-23T08:15:00Z</updated>
-    <summary>Article / Academy / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>25 years on: Frank Lampard opens his Chelsea league account</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/25-years-on-frank-lampard-opens-his-chelsea-league-account"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798018902/editorial/news/2026/12/23/lampard-2002-celebration.jpg"/>
-    <id>tag:chelseafc.com,2026:news:OijqskwmUw8p69KEAX0Zg</id>
-    <published>2026-12-23T06:00:00Z</published>
-    <updated>2026-12-23T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
