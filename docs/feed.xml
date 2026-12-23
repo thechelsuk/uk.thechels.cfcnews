@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-22T16:30:00Z</updated>
+  <updated>2026-12-23T09:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Coventry vs Chelsea preview: TV channel, kick-off time and how to watch</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/coventry-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798014697/editorial/news/2026/12/23/GettyImages-2309666577.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1LPWB4CxM7zcxnnGZLV4x8</id>
+    <published>2026-12-23T09:00:00Z</published>
+    <updated>2026-12-23T09:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Made in Cobham: Isaac Badu</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/made-in-cobham-isaac-badu"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797866872/editorial/Academy/CL1_3111_p7NSCr70_2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:651p08WAeybn6bB3cpM1xC</id>
+    <published>2026-12-23T08:15:00Z</published>
+    <updated>2026-12-23T08:15:00Z</updated>
+    <summary>Article / Academy / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>25 years on: Frank Lampard opens his Chelsea league account</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/25-years-on-frank-lampard-opens-his-chelsea-league-account"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798018902/editorial/news/2026/12/23/lampard-2002-celebration.jpg"/>
+    <id>tag:chelseafc.com,2026:news:OijqskwmUw8p69KEAX0Zg</id>
+    <published>2026-12-23T06:00:00Z</published>
+    <updated>2026-12-23T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>In pictures: The story of Sam Kerr at Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/in-pictures-the-story-of-sam-kerr-at-chelsea"/>
@@ -87,32 +114,5 @@
     <published>2026-12-22T14:15:00Z</published>
     <updated>2026-12-22T14:15:00Z</updated>
     <summary>Article / Stadium Tours / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Moises Caicedo targeting swift improvements after Christmas</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/moises-caicedo-targeting-swift-improvements-after-christmas"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797936896/editorial/news/2026/12/22/caicedo-villa-home.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1fOHBq4VlQzBhGXqzx7aVe</id>
-    <published>2026-12-22T12:00:00Z</published>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Date and kick-off confirmed for Chelsea Women's FA Cup tie against West Ham</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/date-and-kick-off-confirmed-for-chelsea-womens-fa-cup-tie-against-west-ham"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797600849/editorial/news/2026/12/18/GettyImages-2215704623.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3Rpn5Dvgd20nriopXwM10W</id>
-    <published>2026-12-22T12:00:00Z</published>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Women’s FA Cup hospitality now on sale</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-fa-cup-hospitality-now-on-sale"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797939423/editorial/venue/Hospo/Chelsea_Women_goal_celebration_at_AFC_Wimbledon_Stadium.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7HhBADkbx4AU1w4eByYYC</id>
-    <published>2026-12-22T14:20:00Z</published>
-    <updated>2026-12-22T14:20:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
