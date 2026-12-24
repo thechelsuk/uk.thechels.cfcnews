@@ -4,9 +4,63 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-23T19:49:40Z</updated>
+  <updated>2026-12-24T09:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>What kit are Chelsea wearing against Coventry City?</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-coventry-city"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795176141/editorial/stadium-views/other-clubs/Coventry_stadium_aerial_view.jpg"/>
+    <id>tag:chelseafc.com,2026:news:jw3B8Y5LfrygGkOgzTKpK</id>
+    <published>2026-12-24T09:00:00Z</published>
+    <updated>2026-12-24T09:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>FPL 2026/27: Chelsea Gameweek 17</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-17"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798034778/editorial/news/2026/12/23/Joao_Pedro_Aston_Villa.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7qVa0ZmlymhmPEzyIGPJ6K</id>
+    <published>2026-12-24T08:30:00Z</published>
+    <updated>2026-12-24T08:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea vs Coventry: Key statistics and facts</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798049662/editorial/news/2026/12/23/Chelsea_players_vs_Man_City.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4gdtIM8F7A3rg8mBle4wiV</id>
+    <published>2026-12-24T08:00:11Z</published>
+    <updated>2026-12-24T08:00:11Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Vote for your Chelsea Women's Constant Contact December Goal of the Month! </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/vote-for-chelsea-women-constant-contact-december-goal-of-the-month"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797957104/editorial/news/2026/12/22/GettyImages-2310239583.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5c4q8pBKlGycA1g4lGjMp2</id>
+    <published>2026-12-24T08:00:00Z</published>
+    <updated>2026-12-24T08:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Vote for your Women's Goal of the Month! </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/womens-december-2026-goal-of-the-month-vote"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798026222/video/2026/12/23/GOTM_Women_Dec.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7lVaYK3VShKW6LymB0hqo4</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Pep Chavarria ready to adapt to a Christmas unlike any other</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/pep-chavarria-ready-to-adapt-to-a-christmas-unlike-any-other"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797417148/editorial/news/2026/12/16/GettyImages-2293836871.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6utNE1RCOJRGCFngPfeKNY</id>
+    <published>2026-12-24T06:00:00Z</published>
+    <updated>2026-12-24T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea stars bring Christmas cheer to hospitals</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/chelsea-stars-visit-hospitals-for-christmas"/>
@@ -59,60 +113,6 @@
     <id>tag:chelseafc.com,2026:news:1xVJmfRVHguOI01z0vZ80k</id>
     <published>2026-12-23T14:10:00Z</published>
     <updated>2026-12-23T14:10:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Hannah Hampton nominated for December Save of the Month</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/hannah-hampton-nominated-for-december-save-of-the-month"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798014194/editorial/news/2026/12/23/HH-Option-1-169.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7AyEIXeYV2QSSOKXMvNkdm</id>
-    <published>2026-12-23T14:00:00Z</published>
-    <updated>2026-12-23T14:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Thompson nominated for December WSL Goal of the Month</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/thompson-nominated-for-december-wsl-goal-of-the-month"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797944749/editorial/news/2026/12/22/GettyImages-2309489276.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6F2ojWHz3zOOlvUR9PZY75</id>
-    <published>2026-12-23T13:00:00Z</published>
-    <updated>2026-12-23T13:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Sonia Bompastor up for WSL Manager of the Month Award</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/sonia-bompastor-up-for-for-wsl-manager-of-the-month-award"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797948107/editorial/news/2026/12/22/HAT19989_Rm7uQIEg.jpg"/>
-    <id>tag:chelseafc.com,2026:news:76LphOMeoxVSR8AfQmxM2l</id>
-    <published>2026-12-23T12:00:00Z</published>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Inside the GK Union | S4 EP 10</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/hampton-peng-and-spencer-gk-union-or-s4-ep-10-or-we-are-chelsea-podcast"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797961013/video/2026/12/22/WAC_S4_E10_GK_Union_thumbnail_no_Hannah.jpg"/>
-    <id>tag:chelseafc.com,2026:news:JJkYVxm1Tw1FAQtKicnGP</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Chelsea stars Wieke Kaptein and Ellie Carpenter nominated for WSL Player of the Month</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-stars-wieke-kaptein-and-ellie-carpenter-nominated-for-wsl-player-of"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797763825/editorial/news/2026/12/20/GettyImages-2310696500.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6dHUpxIdmuqX4enA0lxXm9</id>
-    <published>2026-12-23T11:00:00Z</published>
-    <updated>2026-12-23T11:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Coventry vs Chelsea preview: TV channel, kick-off time and how to watch</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/coventry-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798014697/editorial/news/2026/12/23/GettyImages-2309666577.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1LPWB4CxM7zcxnnGZLV4x8</id>
-    <published>2026-12-23T09:00:00Z</published>
-    <updated>2026-12-23T09:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
