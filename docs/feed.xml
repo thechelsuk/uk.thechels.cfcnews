@@ -4,9 +4,72 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-24T09:00:00Z</updated>
+  <updated>2026-12-24T16:25:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Training gallery: Christmas Eve at Cobham!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-christmas-eve-at-cobham"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798128937/editorial/news/2026/12/24/DTW_1277.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1AGP7WDcIYCZNs2i41bSlw</id>
+    <published>2026-12-24T16:25:00Z</published>
+    <updated>2026-12-24T16:25:00Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Drogba, Alex and a Chelsea Cup win: Our last visit to Coventry</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/drogba-alex-and-a-chelsea-cup-win-our-last-visit-to-coventry"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797420893/editorial/news/2026/12/16/GettyImages-85286633.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7nRx708pRB0WlZKOERZky0</id>
+    <published>2026-12-24T14:00:00Z</published>
+    <updated>2026-12-24T14:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Mike Penders: My journey to Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/mike-penders-my-journey-to-chelsea"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798100008/editorial/news/2026/12/23/penders-new-contract.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3CN2Wmzwhxy0PytJxVf38p</id>
+    <published>2026-12-24T11:00:00Z</published>
+    <updated>2026-12-24T11:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Mike Penders signs new Chelsea contract!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/mike-penders-signs-new-chelsea-contract"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798066566/restricted/2026/Mike%20Penders/Mike_Penders_Chelsea_contract.jpg"/>
+    <id>tag:chelseafc.com,2026:news:PDZxILTTZT6Y9F0pMb4Is</id>
+    <published>2026-12-24T11:00:00Z</published>
+    <updated>2026-12-24T11:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>More years in Blue for Penders!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/mike-penders-signs-new-contract-or-hero-16x9"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798106958/video/2026/12/24/PLAYER_SIGNS_copy.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1BemyY4Pc5YTMHGyQYj3cY</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Premier League ticket news: Nottingham Forest at home</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798106234/editorial/Stamford%20Bridge%20general%20shots/Stamford_Bridge_-_evening_view_-_2026-27.jpg"/>
+    <id>tag:chelseafc.com,2026:news:JUL46rBlr5gDTAIY0Hh22</id>
+    <published>2026-12-24T11:30:00Z</published>
+    <updated>2026-12-24T11:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Women trio tell us their Christmas traditions</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-women-trio-tell-us-their-christmas-traditions"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798037846/editorial/news/2026/12/23/HAT16121_MHwN7pWB.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2cNfiu3hNKWc65NI4sudQX</id>
+    <published>2026-12-24T10:00:00Z</published>
+    <updated>2026-12-24T10:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>What kit are Chelsea wearing against Coventry City?</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-coventry-city"/>
@@ -26,6 +89,15 @@
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
   <entry>
+    <title>Plan your visit: Christmas opening times for Stamford Bridge</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/make-more-of-your-festive-visit-to-stamford-bridge"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797252783/editorial/venue/Tours%20and%20Museum/Stadium_Tours_-_Christmas_2026.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4vQ45jZX0uq2z5RjwUmTZc</id>
+    <published>2026-12-24T08:30:00Z</published>
+    <updated>2026-12-24T08:30:00Z</updated>
+    <summary>Article / Stadium Tours / date-source:article</summary>
+  </entry>
+  <entry>
     <title>Chelsea vs Coventry: Key statistics and facts</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798049662/editorial/news/2026/12/23/Chelsea_players_vs_Man_City.jpg"/>
@@ -42,77 +114,5 @@
     <published>2026-12-24T08:00:00Z</published>
     <updated>2026-12-24T08:00:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Vote for your Women's Goal of the Month! </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/womens-december-2026-goal-of-the-month-vote"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798026222/video/2026/12/23/GOTM_Women_Dec.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7lVaYK3VShKW6LymB0hqo4</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Pep Chavarria ready to adapt to a Christmas unlike any other</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/pep-chavarria-ready-to-adapt-to-a-christmas-unlike-any-other"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797417148/editorial/news/2026/12/16/GettyImages-2293836871.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6utNE1RCOJRGCFngPfeKNY</id>
-    <published>2026-12-24T06:00:00Z</published>
-    <updated>2026-12-24T06:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea stars bring Christmas cheer to hospitals</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/chelsea-stars-visit-hospitals-for-christmas"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797954793/video/2026/12/22/CFC-foundation_xmasvisits.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1CMBZgTtdA5dSU6lERAG8p</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Training gallery: Focus turns to Coventry</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-focus-turns-to-coventry"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798046797/editorial/news/2026/12/23/DTW_0096.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5N4NyJMQgjTPugoMylBaHg</id>
-    <published>2026-12-23T19:49:40Z</published>
-    <updated>2026-12-23T19:49:40Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso: Chelsea ready to move forward as Coventry await</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-chelsea-ready-to-move-forward-as-coventry-await"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796137480/editorial/news/2026/12/01/alonso-training-dec-2026.jpg"/>
-    <id>tag:chelseafc.com,2026:news:r7zHfCbbRM9cJGoonNqkr</id>
-    <published>2026-12-23T16:45:00Z</published>
-    <updated>2026-12-23T16:45:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Last-minute gifting ideas for Chelsea fans </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/last-minute-gifting-ideas-for-chelsea-fans"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797858039/editorial/news/2026/12/21/GettyImages-2253332352.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2EZ7BAb3S15GSCtqeVt9lO</id>
-    <published>2026-12-23T17:00:00Z</published>
-    <updated>2026-12-23T17:00:00Z</updated>
-    <summary>Article / On sale / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso press conference 🎙️</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/alonso-press-conference-pre-coventry-a-pl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798036421/video/2026/12/23/261223_Presser_thumbnail.jpg"/>
-    <id>tag:chelseafc.com,2026:news:eq5eLcWXxxXmNWY7s5nNF</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso confirms Chelsea team news for Coventry</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1793110831/editorial/news/2026/10/27/Xabi_Alonso_conducts_press_conference.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1xVJmfRVHguOI01z0vZ80k</id>
-    <published>2026-12-23T14:10:00Z</published>
-    <updated>2026-12-23T14:10:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
