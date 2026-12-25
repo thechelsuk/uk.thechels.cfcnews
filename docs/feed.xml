@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-24T20:00:00Z</updated>
+  <updated>2026-12-25T00:01:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Merry Christmas from Chelsea FC!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/merry-christmas-from-chelsea-fc-2026"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798024404/editorial/news/2026/12/23/GettyImages-2253332352.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3ut5ndNUzGT8SmM9FbTfW</id>
+    <published>2026-12-25T00:01:00Z</published>
+    <updated>2026-12-25T00:01:00Z</updated>
+    <summary>Article / Club / date-source:article</summary>
+  </entry>
   <entry>
     <title>Gallery: Blues surprise local hospitals ahead of Christmas </title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/gallery-blues-surprise-local-hospitals-ahead-of-christmas"/>
@@ -105,14 +114,5 @@
     <published>2026-12-24T08:30:00Z</published>
     <updated>2026-12-24T08:30:00Z</updated>
     <summary>Article / Stadium Tours / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea vs Coventry: Key statistics and facts</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798049662/editorial/news/2026/12/23/Chelsea_players_vs_Man_City.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4gdtIM8F7A3rg8mBle4wiV</id>
-    <published>2026-12-24T08:00:11Z</published>
-    <updated>2026-12-24T08:00:11Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
