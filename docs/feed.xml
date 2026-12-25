@@ -4,9 +4,54 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-25T00:01:00Z</updated>
+  <updated>2026-12-25T08:30:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>25 pictures from Chelsea Christmases past and present</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/25-pictures-from-chelsea-christmases-past-and-present-2026"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798102948/editorial/news/2026/12/24/GettyImages-897542726.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1veQau8NDgFSvS2KB0yaWW</id>
+    <published>2026-12-25T08:30:00Z</published>
+    <updated>2026-12-25T08:30:00Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Chelsea Women's Christmas Quiz</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/chelsea-womens-christmas-quiz-2026"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798023100/video/2026/12/23/Thumbnail_CFCW_Xmas.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6u4pvQTKtZ3LCHU8BYwja1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Estevao shares his Christmas traditions</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/estevao-shares-his-christmas-traditions-or-16x9"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798023100/video/2026/12/23/Thumbnail_estavao.jpg"/>
+    <id>tag:chelseafc.com,2026:news:46lNrRvOpJaArizWrVRpaI</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Sonia Bompastor's Christmas Day message to Blues fans</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/a-christmas-day-message-from-sonia-bompastor-2026"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797940715/editorial/news/2026/12/22/GettyImages-2310241185.jpg"/>
+    <id>tag:chelseafc.com,2026:news:orWYFBzfO7c5io61Rx2fJ</id>
+    <published>2026-12-25T06:00:00Z</published>
+    <updated>2026-12-25T06:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>A Christmas Day message to Chelsea supporters from Xabi Alonso</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/a-christmas-day-message-to-chelsea-supporters-from-xabi-alonso"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798044563/editorial/news/2026/12/23/Xabi_Alonso_Xmas_message_2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6je2JNmi28ZGlf2GlCIFVR</id>
+    <published>2026-12-25T06:00:00Z</published>
+    <updated>2026-12-25T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Merry Christmas from Chelsea FC!</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/merry-christmas-from-chelsea-fc-2026"/>
@@ -69,50 +114,5 @@
     <published>2026-12-24T00:00:00Z</published>
     <updated>2026-12-24T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Premier League ticket news: Nottingham Forest at home</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/premier-league-ticket-news-nottingham-forest-at-home-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798106234/editorial/Stamford%20Bridge%20general%20shots/Stamford_Bridge_-_evening_view_-_2026-27.jpg"/>
-    <id>tag:chelseafc.com,2026:news:JUL46rBlr5gDTAIY0Hh22</id>
-    <published>2026-12-24T11:30:00Z</published>
-    <updated>2026-12-24T11:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Chelsea Women trio tell us their Christmas traditions</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-women-trio-tell-us-their-christmas-traditions"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798037846/editorial/news/2026/12/23/HAT16121_MHwN7pWB.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2cNfiu3hNKWc65NI4sudQX</id>
-    <published>2026-12-24T10:00:00Z</published>
-    <updated>2026-12-24T10:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>What kit are Chelsea wearing against Coventry City?</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-coventry-city"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795176141/editorial/stadium-views/other-clubs/Coventry_stadium_aerial_view.jpg"/>
-    <id>tag:chelseafc.com,2026:news:jw3B8Y5LfrygGkOgzTKpK</id>
-    <published>2026-12-24T09:00:00Z</published>
-    <updated>2026-12-24T09:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>FPL 2026/27: Chelsea Gameweek 17</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-17"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798034778/editorial/news/2026/12/23/Joao_Pedro_Aston_Villa.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7qVa0ZmlymhmPEzyIGPJ6K</id>
-    <published>2026-12-24T08:30:00Z</published>
-    <updated>2026-12-24T08:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Plan your visit: Christmas opening times for Stamford Bridge</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/make-more-of-your-festive-visit-to-stamford-bridge"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797252783/editorial/venue/Tours%20and%20Museum/Stadium_Tours_-_Christmas_2026.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4vQ45jZX0uq2z5RjwUmTZc</id>
-    <published>2026-12-24T08:30:00Z</published>
-    <updated>2026-12-24T08:30:00Z</updated>
-    <summary>Article / Stadium Tours / date-source:article</summary>
   </entry>
 </feed>
