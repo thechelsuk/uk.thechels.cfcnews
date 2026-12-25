@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-25T08:30:00Z</updated>
+  <updated>2026-12-25T09:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>New traditions and family visits: How four Blues are celebrating Christmas</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/new-traditions-and-family-visits-how-four-blues-are-celebrating-christmas"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798059296/editorial/news/2026/12/23/2295961827.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3fPnMuTlJAojcW34TYV7yd</id>
+    <published>2026-12-25T09:00:00Z</published>
+    <updated>2026-12-25T09:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>25 pictures from Chelsea Christmases past and present</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/25-pictures-from-chelsea-christmases-past-and-present-2026"/>
@@ -105,14 +114,5 @@
     <published>2026-12-24T11:00:00Z</published>
     <updated>2026-12-24T11:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>More years in Blue for Penders!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/mike-penders-signs-new-contract-or-hero-16x9"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798106958/video/2026/12/24/PLAYER_SIGNS_copy.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1BemyY4Pc5YTMHGyQYj3cY</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
