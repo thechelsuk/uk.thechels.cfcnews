@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-26T19:30:00Z</updated>
+  <updated>2026-12-26T22:30:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Alonso updates on Lacroix and Emegha fitness ahead of Coventry</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-updates-on-lacroix-and-emegha-fitness-ahead-of-coventry"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798039179/editorial/news/2026/12/23/Lacroix_Chelsea.jpg"/>
+    <id>tag:chelseafc.com,2026:news:XG50v1JDqp5OknmnwOabb</id>
+    <published>2026-12-26T22:30:00Z</published>
+    <updated>2026-12-26T22:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>All you need to know: Coventry City vs Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/all-you-need-to-know-coventry-city-vs-chelsea"/>
@@ -102,15 +111,6 @@
     <link rel="alternate" href="https://www.chelseafc.com/en/video/chelsea-womens-christmas-quiz-2026"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798023100/video/2026/12/23/Thumbnail_CFCW_Xmas.jpg"/>
     <id>tag:chelseafc.com,2026:news:6u4pvQTKtZ3LCHU8BYwja1</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Estevao shares his Christmas traditions</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/estevao-shares-his-christmas-traditions-or-16x9"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798023100/video/2026/12/23/Thumbnail_estavao.jpg"/>
-    <id>tag:chelseafc.com,2026:news:46lNrRvOpJaArizWrVRpaI</id>
     <published>2026-12-23T00:00:00Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
