@@ -4,9 +4,45 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-25T09:00:00Z</updated>
+  <updated>2026-12-26T19:30:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>How Chelsea made English football history on Boxing Day</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/remember-when-chelsea-selected-first-all-foreign-team-"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1766067028/editorial/news/2025/12/18/Tore_Andre_Flo_celebrates_vs_Southampton_Boxing_Day_1999.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7KrAaVMZCBUonjgoRdzOh4</id>
+    <published>2026-12-26T19:30:00Z</published>
+    <updated>2026-12-26T19:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Top 10 Boxing Day Goals 🔟</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/top-10-boxing-day-goals-2025"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1766576226/video/2025/12/24/best_boxing_day_goals_thumbnail.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7Dace5K6VIFUFaTYDy4ukI</id>
+    <published>2025-12-24T00:00:00Z</published>
+    <updated>2025-12-24T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Watch Chelsea’s 2005 Boxing Day thriller against Fulham in full! </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/watch-chelseas-2005-boxing-day-thriller-against-fulham-in-full"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798104481/editorial/news/2026/12/24/GettyImages-57165367.jpg"/>
+    <id>tag:chelseafc.com,2026:news:E67msvC0nIeGDujjwZJJR</id>
+    <published>2026-12-26T06:00:00Z</published>
+    <updated>2026-12-26T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Classic Match: Chelsea 3-2 Fulham</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-classic-match-chelsea-3-2-fulham-premier-league-2005-06"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797962252/video/2026/12/22/Chelsea_vs_Fulham_2005_.png"/>
+    <id>tag:chelseafc.com,2026:news:1KaKWfFOtwmzQ9PPDTvYwO</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
   <entry>
     <title>New traditions and family visits: How four Blues are celebrating Christmas</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/new-traditions-and-family-visits-how-four-blues-are-celebrating-christmas"/>
@@ -78,41 +114,5 @@
     <published>2026-12-24T20:00:00Z</published>
     <updated>2026-12-24T20:00:00Z</updated>
     <summary>Gallery / Club / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Training gallery: Christmas Eve at Cobham!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-christmas-eve-at-cobham"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798128937/editorial/news/2026/12/24/DTW_1277.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1AGP7WDcIYCZNs2i41bSlw</id>
-    <published>2026-12-24T16:25:00Z</published>
-    <updated>2026-12-24T16:25:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Drogba, Alex and a Chelsea Cup win: Our last visit to Coventry</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/drogba-alex-and-a-chelsea-cup-win-our-last-visit-to-coventry"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797420893/editorial/news/2026/12/16/GettyImages-85286633.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7nRx708pRB0WlZKOERZky0</id>
-    <published>2026-12-24T14:00:00Z</published>
-    <updated>2026-12-24T14:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Mike Penders: My journey to Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/mike-penders-my-journey-to-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798100008/editorial/news/2026/12/23/penders-new-contract.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3CN2Wmzwhxy0PytJxVf38p</id>
-    <published>2026-12-24T11:00:00Z</published>
-    <updated>2026-12-24T11:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Mike Penders signs new Chelsea contract!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/mike-penders-signs-new-chelsea-contract"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798066566/restricted/2026/Mike%20Penders/Mike_Penders_Chelsea_contract.jpg"/>
-    <id>tag:chelseafc.com,2026:news:PDZxILTTZT6Y9F0pMb4Is</id>
-    <published>2026-12-24T11:00:00Z</published>
-    <updated>2026-12-24T11:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
