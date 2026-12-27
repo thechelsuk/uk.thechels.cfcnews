@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-26T23:10:00Z</updated>
+  <updated>2026-12-27T08:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Caicedo on fighting for consistency and learning from Alonso</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/caicedo-on-fighting-for-consistency-and-learning-from-alonso"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798299065/editorial/news/2026/12/26/caicedo-stock-stamford-bridge-2627.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2rUp12RYzBkaZT4iI17T0k</id>
+    <published>2026-12-27T08:00:00Z</published>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Coventry vs Chelsea | We're all watching together</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/hype-pre-coventry-a-premier-league-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798319127/editorial/news/2026/12/26/Screenshot_2026-12-26_at_20.59.10.png"/>
+    <id>tag:chelseafc.com,2026:news:1OopIayUeTvhAxSu8NGGAF</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Alonso excited to come up against Blues legend Lampard once more</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-excited-to-come-up-against-blues-legend-lampard-once-more"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798277540/editorial/news/2026/12/26/alonso-lampard-2004.jpg"/>
+    <id>tag:chelseafc.com,2026:news:RPLiQBXYlOVJmV8fIaYDk</id>
+    <published>2026-12-27T06:00:00Z</published>
+    <updated>2026-12-27T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Coventry vs Chelsea preview: TV channel, kick-off time and how to watch</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/coventry-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch"/>
@@ -87,32 +114,5 @@
     <published>2026-12-26T06:00:00Z</published>
     <updated>2026-12-26T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Classic Match: Chelsea 3-2 Fulham</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-classic-match-chelsea-3-2-fulham-premier-league-2005-06"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797962252/video/2026/12/22/Chelsea_vs_Fulham_2005_.png"/>
-    <id>tag:chelseafc.com,2026:news:1KaKWfFOtwmzQ9PPDTvYwO</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>New traditions and family visits: How four Blues are celebrating Christmas</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/new-traditions-and-family-visits-how-four-blues-are-celebrating-christmas"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798059296/editorial/news/2026/12/23/2295961827.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3fPnMuTlJAojcW34TYV7yd</id>
-    <published>2026-12-25T09:00:00Z</published>
-    <updated>2026-12-25T09:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>25 pictures from Chelsea Christmases past and present</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/25-pictures-from-chelsea-christmases-past-and-present-2026"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798102948/editorial/news/2026/12/24/GettyImages-897542726.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1veQau8NDgFSvS2KB0yaWW</id>
-    <published>2026-12-25T08:30:00Z</published>
-    <updated>2026-12-25T08:30:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
   </entry>
 </feed>
