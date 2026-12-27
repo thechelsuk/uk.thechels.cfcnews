@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-27T08:00:00Z</updated>
+  <updated>2026-12-27T13:28:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Xabi Alonso on how Blues will benefit from Joao Pedro's return </title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-on-how-blues-will-benefit-from-joao-pedros-return"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798377969/editorial/match-reports/2026-27/Coventry%20%28A%29/Joao_Pedro_pre-Coventry.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1w3Et99lL67VImhId0rCIS</id>
+    <published>2026-12-27T13:28:00Z</published>
+    <updated>2026-12-27T13:28:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Confirmed Chelsea line up vs Coventry City</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798375063/editorial/match-reports/2026-27/Coventry%20%28A%29/DAZ_2448-3572450.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6epgYvYIVF1q9Ags06ZEZU</id>
+    <published>2026-12-27T12:45:00Z</published>
+    <updated>2026-12-27T12:45:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Wieke Kaptein: 'We want to inspire women and girls to have big dreams'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/wieke-kaptein-we-want-to-inspire-women-and-girls-to-have-big-dreams"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798107562/editorial/news/2026/12/24/HAT22354_4BHLks8Z.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4mekVVu1JZMPta76Xpiy9T</id>
+    <published>2026-12-27T10:00:00Z</published>
+    <updated>2026-12-27T10:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Caicedo on fighting for consistency and learning from Alonso</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/caicedo-on-fighting-for-consistency-and-learning-from-alonso"/>
@@ -86,33 +113,6 @@
     <id>tag:chelseafc.com,2026:news:7KrAaVMZCBUonjgoRdzOh4</id>
     <published>2026-12-26T19:30:00Z</published>
     <updated>2026-12-26T19:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Top 10 Boxing Day Goals 🔟</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/top-10-boxing-day-goals-2025"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1766576226/video/2025/12/24/best_boxing_day_goals_thumbnail.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7Dace5K6VIFUFaTYDy4ukI</id>
-    <published>2025-12-24T00:00:00Z</published>
-    <updated>2025-12-24T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Moises Caicedo on his affection and respect for 'top player' Romeo Lavia </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/moises-caicedo-on-his-affection-and-respect-for-top-player-romeo-lavia"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797848717/editorial/news/2026/12/21/GettyImages-2305485506.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6Ka3jUXaOygXQrSomV0neN</id>
-    <published>2026-12-26T07:00:00Z</published>
-    <updated>2026-12-26T07:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Watch Chelsea’s 2005 Boxing Day thriller against Fulham in full! </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/watch-chelseas-2005-boxing-day-thriller-against-fulham-in-full"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798104481/editorial/news/2026/12/24/GettyImages-57165367.jpg"/>
-    <id>tag:chelseafc.com,2026:news:E67msvC0nIeGDujjwZJJR</id>
-    <published>2026-12-26T06:00:00Z</published>
-    <updated>2026-12-26T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
