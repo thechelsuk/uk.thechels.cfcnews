@@ -8,6 +8,24 @@
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
   <entry>
+    <title>Extended: Coventry City 1-3 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-coventry-city-1-3-chelsea-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798389822/video/2026/12/27/EXTENDED.png"/>
+    <id>tag:chelseafc.com,2026:news:2j7X5tWNonXWLqX4uf2IfB</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Full Match: Coventry vs Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-coventry-vs-chelsea-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798389822/video/2026/12/27/FULL_MATCH.png"/>
+    <id>tag:chelseafc.com,2026:news:5HrvEIxaqKkX2PYRGm47WP</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
     <title>Jordan Henderson delighted with three points and ‘outstanding’ Joao Pedro</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/jordan-henderson-delighted-with-three-points-and-outstanding-joao-pedro"/>
     <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798394855/editorial/match-reports/2026-27/Coventry%20%28A%29/henderson-coventry-a.jpg"/>
@@ -95,24 +113,6 @@
     <id>tag:chelseafc.com,2026:news:6epgYvYIVF1q9Ags06ZEZU</id>
     <published>2026-12-27T12:45:00Z</published>
     <updated>2026-12-27T12:45:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Wieke Kaptein: 'We want to inspire women and girls to have big dreams'</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/wieke-kaptein-we-want-to-inspire-women-and-girls-to-have-big-dreams"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798107562/editorial/news/2026/12/24/HAT22354_4BHLks8Z.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4mekVVu1JZMPta76Xpiy9T</id>
-    <published>2026-12-27T10:00:00Z</published>
-    <updated>2026-12-27T10:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Caicedo on fighting for consistency and learning from Alonso</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/caicedo-on-fighting-for-consistency-and-learning-from-alonso"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798299065/editorial/news/2026/12/26/caicedo-stock-stamford-bridge-2627.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2rUp12RYzBkaZT4iI17T0k</id>
-    <published>2026-12-27T08:00:00Z</published>
-    <updated>2026-12-27T08:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
