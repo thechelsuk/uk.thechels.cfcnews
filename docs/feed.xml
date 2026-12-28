@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-27T19:00:00Z</updated>
+  <updated>2026-12-28T06:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea Diary: 2027 awaits!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-diary-2027-awaits"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798396478/editorial/match-reports/2026-27/Coventry%20%28A%29/GettyImages-2311080334.jpg"/>
+    <id>tag:chelseafc.com,2026:news:30sLgbs6LkEVywFQeLmnXm</id>
+    <published>2026-12-28T06:00:00Z</published>
+    <updated>2026-12-28T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Extended: Coventry City 1-3 Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-coventry-city-1-3-chelsea-or-premier-league-or-2026-27"/>
@@ -104,15 +113,6 @@
     <id>tag:chelseafc.com,2026:news:1w3Et99lL67VImhId0rCIS</id>
     <published>2026-12-27T13:28:00Z</published>
     <updated>2026-12-27T13:28:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Confirmed Chelsea line up vs Coventry City</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798375063/editorial/match-reports/2026-27/Coventry%20%28A%29/DAZ_2448-3572450.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6epgYvYIVF1q9Ags06ZEZU</id>
-    <published>2026-12-27T12:45:00Z</published>
-    <updated>2026-12-27T12:45:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
