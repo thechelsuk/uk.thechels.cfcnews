@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-28T21:00:00Z</updated>
+  <updated>2026-12-29T08:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>FPL 2026/27: Chelsea Gameweek 18</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-18"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798475175/GettyImages-2310885718_1_msepfe.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4aEZ91V1UPBsfJdwGw6Asv</id>
+    <published>2026-12-29T08:00:00Z</published>
+    <updated>2026-12-29T08:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>OTD: Hazard's beauty vs Liverpool</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/hazard-v-liverpool-or-2013-14"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1767026316/video/2025/12/29/16x9_Hazard_goal_vs_Liverpool_h__EPL_2013-14_v2.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3kdEKWUIvGscmS0c0nJQEs</id>
+    <published>2025-12-29T00:00:00Z</published>
+    <updated>2025-12-29T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>What kit are Chelsea wearing against Ipswich Town?</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-ipswich-town"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797872407/editorial/news/2026/12/21/GettyImages-2190924944.jpg"/>
+    <id>tag:chelseafc.com,2026:news:49WDxX0YpEAskH9yYZuLAn</id>
+    <published>2026-12-29T06:00:00Z</published>
+    <updated>2026-12-29T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Pedro Neto analyses his role at Chelsea this season</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/pedro-neto-analyses-his-role-at-chelsea-this-season"/>
@@ -86,33 +113,6 @@
     <id>tag:chelseafc.com,2026:news:34eiVbffF7g2B6fReWvL9V</id>
     <published>2026-12-28T09:10:00Z</published>
     <updated>2026-12-28T09:10:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Ellie Carpenter on her 'home away from home' at Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/ellie-carpenter-on-her-home-away-from-home-at-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1797353727/editorial/news/2026/12/15/GettyImages-2309913825.jpg"/>
-    <id>tag:chelseafc.com,2026:news:62soQPKMCrhuxhkMf23Syw</id>
-    <published>2026-12-28T08:00:00Z</published>
-    <updated>2026-12-28T08:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>OTD: Geremi unleashes a sensational volley 🔥</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/geremi-top-goals-vs.-portsmouth"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1766830652/video/2025/12/24/geremi.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2DIVhr0eJFpcOc1gnrADTO</id>
-    <published>2025-12-24T00:00:00Z</published>
-    <updated>2025-12-24T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Chelsea Diary: 2027 awaits!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-diary-2027-awaits"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798396478/editorial/match-reports/2026-27/Coventry%20%28A%29/GettyImages-2311080334.jpg"/>
-    <id>tag:chelseafc.com,2026:news:30sLgbs6LkEVywFQeLmnXm</id>
-    <published>2026-12-28T06:00:00Z</published>
-    <updated>2026-12-28T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
