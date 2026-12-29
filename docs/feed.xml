@@ -4,9 +4,27 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-28T16:07:00Z</updated>
+  <updated>2026-12-28T21:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Pedro Neto analyses his role at Chelsea this season</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/pedro-neto-analyses-his-role-at-chelsea-this-season"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798469585/editorial/news/2026/12/28/neto-chelsea-away-stock.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7yfkI0mNCfTRz0UUss86vd</id>
+    <published>2026-12-28T21:00:00Z</published>
+    <updated>2026-12-28T21:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Ipswich vs Chelsea preview: TV channel, kick-off time and how to watch</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/ipswich-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1735581765/editorial/match-reports/2024-25/Ipswich%20away/portman-road-december-2024.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2uiv1l6GxouwvzKpFWjQ4t</id>
+    <published>2026-12-28T19:00:00Z</published>
+    <updated>2026-12-28T19:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Training gallery: Next up is Ipswich</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/training-gallery-next-up-is-ipswich"/>
@@ -96,23 +114,5 @@
     <published>2026-12-28T06:00:00Z</published>
     <updated>2026-12-28T06:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Highlights: Coventry City 1-3 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-highlights-coventry-city-1-3-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798389822/video/2026/12/27/HIGHLIGHTS.png"/>
-    <id>tag:chelseafc.com,2026:news:5c7Zs9nbQzwPMTPgEZlrgW</id>
-    <published>2026-12-27T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Extended: Coventry City 1-3 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-coventry-city-1-3-chelsea-or-premier-league-or-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798389822/video/2026/12/27/EXTENDED.png"/>
-    <id>tag:chelseafc.com,2026:news:2j7X5tWNonXWLqX4uf2IfB</id>
-    <published>2026-12-27T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
