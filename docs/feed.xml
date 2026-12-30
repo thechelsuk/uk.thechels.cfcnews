@@ -4,9 +4,45 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-30T10:00:00Z</updated>
+  <updated>2026-12-30T22:16:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Match report: Ipswich Town 0-4 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798667228/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312310341.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4PZcfEtZqlHDRfZrYRWN7m</id>
+    <published>2026-12-30T22:16:00Z</published>
+    <updated>2026-12-30T22:16:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Alonso on Ezenwata trust and Joao Pedro caution</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-ezenwata-trust-and-joao-pedro-caution"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798657838/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312297478.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2GkrARwbK9gIHYD58u8bT4</id>
+    <published>2026-12-30T20:00:00Z</published>
+    <updated>2026-12-30T20:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Who is Chelsea striker Chizaram Ezenwata, the teenager who starts against Ipswich?</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/who-is-chelsea-striker-chizaram-ezenwata-starts-against-ipswich"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798658912/editorial/news/2026/12/30/ezenwata-ipswich-arrival.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2PbZn2BYPayy8CcCU36ehx</id>
+    <published>2026-12-30T19:30:00Z</published>
+    <updated>2026-12-30T19:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Confirmed Chelsea line up vs Ipswich Town</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-ipswich-town-301226"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798657115/editorial/news/2026/12/30/DAR_1243-3575925.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6VAQjfMzKjdaq4xtlrZVp6</id>
+    <published>2026-12-30T19:00:00Z</published>
+    <updated>2026-12-30T19:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Josh Acheampong: You never know when your time will come</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/josh-acheampong-you-never-know-when-your-time-will-come"/>
@@ -78,41 +114,5 @@
     <published>2026-12-29T15:00:00Z</published>
     <updated>2026-12-29T15:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Holiday Sale on now – with 25% off Stadium Tours and up to 50% Megastore discounts</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/holiday-sale-on-now-with-25-off-stadium-tours-and-up-to-50-megastore"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798544934/editorial/Stamford%20Bridge%20general%20shots/Stamford_Bridge_stadium_view_-_West_Stand_-_Christmas_2026.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7q7cEE5NeosqC1hP3I0gkB</id>
-    <published>2026-12-29T15:30:00Z</published>
-    <updated>2026-12-29T15:30:00Z</updated>
-    <summary>Article / Stadium Tours / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Joao Pedro wins Premier League award for Coventry treble</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/joao-pedro-wins-premier-league-player-of-matchweek-award"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798551564/editorial/news/2026/12/29/GettyImages-2310885963.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2JdEzVuXWqUOaDckgQrMf8</id>
-    <published>2026-12-29T13:50:00Z</published>
-    <updated>2026-12-29T13:50:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Xabi Alonso updates on Marco Palestra, Reece James and Jorrel Hato</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/xabi-alonso-updates-on-marco-palestra-reece-james-and-jorrel-hato"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1795702712/editorial/news/2026/11/26/Xabi_Alonso_press_conference.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5VJRcPD9V4LLstb2MkseuL</id>
-    <published>2026-12-29T13:00:00Z</published>
-    <updated>2026-12-29T13:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso press conference 🎙️</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/alonso-press-conference-pre-ipswich-a-pl-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798549104/video/2026/12/29/261229_PresserThumbnail1.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3ryzytnpVvlfaDma3kgIqx</id>
-    <published>2026-12-29T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
   </entry>
 </feed>
