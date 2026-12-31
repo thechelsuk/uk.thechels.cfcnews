@@ -4,9 +4,72 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-30T22:16:00Z</updated>
+  <updated>2026-12-31T00:01:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Full Match: Ipswich Town vs Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-ipswich-town-vs-chelsea-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798671429/video/2026/12/30/261230_FullMatch.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3LIdnstJa6X8D9JuvMd3So</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Extended: Ipswich Town 0-4 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-extended-ipswich-town-0-4-chelsea-or-premier-league-or-2026-27-1"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798671428/video/2026/12/30/261230_EXTENDED.jpg"/>
+    <id>tag:chelseafc.com,2026:news:zvUVCTMs5PzAtxC1dFigp</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Alonso provides latest on Joao Pedro, Estevao and Welbeck after Ipswich</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-provides-latest-on-joao-pedro-estevao-and-welbeck-after-ipswich"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798673097/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312318214.jpg"/>
+    <id>tag:chelseafc.com,2026:news:4ETci60nkBfBcPywGfC3wO</id>
+    <published>2026-12-31T00:01:00Z</published>
+    <updated>2026-12-31T00:01:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Highlights: Ipswich Town 0-4 Chelsea</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-highlights-ipswich-town-0-4-chelsea-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798671428/video/2026/12/30/261230_HIGHLIGHTS.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3M8L4Rxt1LlLPWazTIPZSF</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Ezenwata: 'I'm proud and grateful for this opportunity'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/chizaram-ezenwata-post-ipswich-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798674787/video/2026/12/30/261230_ChizzyReact.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5U25gzeatGO38aGqAFCBuO</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>'Today we did really well!'</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/video/xabi-alonso-post-ipswich-or-premier-league-or-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798674771/video/2026/12/30/REACTIONS_-_PL.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2ngpYk6aRcwo58bKYRy96r</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video / Video / date-source:path-date</summary>
+  </entry>
+  <entry>
+    <title>Alonso on a worthy win and Ezenwata’s day to remember</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-a-worthy-win-and-ezenwatas-day-to-remember"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798673394/editorial/news/2026/12/30/alonso-ezenwata-ipswich.jpg"/>
+    <id>tag:chelseafc.com,2026:news:3SlphWgV6H4OKAMoBGtS04</id>
+    <published>2026-12-30T23:40:00Z</published>
+    <updated>2026-12-30T23:40:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Match report: Ipswich Town 0-4 Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea"/>
@@ -50,69 +113,6 @@
     <id>tag:chelseafc.com,2026:news:687ta1V0gPXGyi2tybhcci</id>
     <published>2026-12-30T10:00:00Z</published>
     <updated>2026-12-30T10:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Make your January chic: Join us in Pitchview by PIAFF</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/make-your-january-chic-join-us-in-pitchview-by-piaff"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796743146/editorial/venue/Hospo/Pitchview%20by%20PIAFF/Pitchview_by_PIAFF_2.jpg"/>
-    <id>tag:chelseafc.com,2026:news:Nv1s9duPN6cRWj1tD2h8A</id>
-    <published>2026-12-30T09:30:00Z</published>
-    <updated>2026-12-30T09:30:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Ipswich vs Chelsea: All you need to know</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/ipswich-vs-chelsea-all-you-need-to-know-26-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798560473/editorial/news/2026/12/29/GettyImages-2301657993.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1GvtyLDPsx7z4vDX6bRm4u</id>
-    <published>2026-12-30T07:00:00Z</published>
-    <updated>2026-12-30T07:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>OTD: Spencer scored an acrobatic volley 💥</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/john-spencer-top-goals-volley-goals-vs.-liverpool"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1767106522/video/2025/12/30/john_spencer.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4Vc66B4Y0YGC9Skdg56N39</id>
-    <published>2025-12-30T00:00:00Z</published>
-    <updated>2025-12-30T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Becky Spencer on her mentoring role and dodging TikTok dances </title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/becky-spencer-on-her-mentoring-role-and-dodging-tiktok-dances"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796994902/editorial/news/2026/12/11/GettyImages-2309011227.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6G1kE6ajLHBQX1hUOFCg4H</id>
-    <published>2026-12-30T05:00:00Z</published>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Ipswich vs Chelsea | Finishing the year strong</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/video/hype-pre-ipswich-a-premier-league-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798455108/video/2026/12/28/HypeFilm_Ipswich.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3pPCHMqxJDV9HtaBuWPJPH</id>
-    <published>2026-12-28T00:00:00Z</published>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Vote for Chelsea Women's best goal of 2026!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/vote-for-chelsea-womens-best-goal-of-2026"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798540908/editorial/news/2026/12/29/GettyImages-2309913679.jpg"/>
-    <id>tag:chelseafc.com,2026:news:o7ibmBiiYsr00qDQlpCCy</id>
-    <published>2026-12-29T16:00:00Z</published>
-    <updated>2026-12-29T16:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso highlights Rogers’ energy and commitment</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-highlights-rogers-energy-and-commitment"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798552335/editorial/news/2026/12/29/GettyImages-2309670280.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5tOmF0QfPbdy9g4Vp0OKqI</id>
-    <published>2026-12-29T15:00:00Z</published>
-    <updated>2026-12-29T15:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
