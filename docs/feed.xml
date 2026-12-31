@@ -4,9 +4,63 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-31T00:01:00Z</updated>
+  <updated>2026-12-31T11:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Gusto delighted for Chelsea Academy debutant Ezenwata after Ipswich win</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/gusto-delighted-for-chelsea-academy-debutant-ezenwata-after-ipswich-win"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798710338/editorial/news/2026/12/31/GettyImages-2312320997.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5DxRSKyBTgFLFHgh7ifSHN</id>
+    <published>2026-12-31T11:00:00Z</published>
+    <updated>2026-12-31T11:00:00Z</updated>
+    <summary>Article / News / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Revealed: Your Player of the Match against Ipswich!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-ipswich"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798706172/editorial/news/2026/12/31/GettyImages-2312314267.jpg"/>
+    <id>tag:chelseafc.com,2026:news:58Vpnga4sVQG9amMdZvrWp</id>
+    <published>2026-12-31T09:30:00Z</published>
+    <updated>2026-12-31T09:30:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Match gallery: Blues end 2026 in style!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/match-gallery-blues-end-2026-in-style"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798706282/editorial/news/2026/12/31/GettyImages-2312319319.jpg"/>
+    <id>tag:chelseafc.com,2026:news:1vlpxibK4pq2rKhgzc9Qdc</id>
+    <published>2026-12-31T09:00:00Z</published>
+    <updated>2026-12-31T09:00:00Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Nathalie Bjorn on being stronger for a challenging year and looking to a promising 2027</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/nathalie-bjorn-on-coming-out-stronger-after-a-challenging-year-and-looking"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798023836/editorial/news/2026/12/23/GettyImages-2310696563.jpg"/>
+    <id>tag:chelseafc.com,2026:news:10O6P257Got0mCaMjvU8HX</id>
+    <published>2026-12-31T08:00:00Z</published>
+    <updated>2026-12-31T08:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Women’s Super League ticket news: Tottenham away</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-tottenham-away-2026-27"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1711122485/editorial/news/2024/03/22/Brisbane_Road_WSL.jpg"/>
+    <id>tag:chelseafc.com,2026:news:7ppZflRtJjbBVpeJuUbaqn</id>
+    <published>2026-12-31T10:00:00Z</published>
+    <updated>2026-12-31T10:00:00Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Two-goal Caicedo on an ‘amazing night’ and ‘intelligent’ performance</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/two-goal-caicedo-on-an-amazing-night-and-intelligent-performance"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798679833/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312314280.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6JhgMLRt2ZvSXY80BpGQCy</id>
+    <published>2026-12-31T06:00:00Z</published>
+    <updated>2026-12-31T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Full Match: Ipswich Town vs Chelsea</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/pl-full-match-ipswich-town-vs-chelsea-or-premier-league-or-2026-27"/>
@@ -60,59 +114,5 @@
     <published>2026-12-30T00:00:00Z</published>
     <updated>2026-12-30T00:00:00Z</updated>
     <summary>Video / Video / date-source:path-date</summary>
-  </entry>
-  <entry>
-    <title>Alonso on a worthy win and Ezenwata’s day to remember</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-a-worthy-win-and-ezenwatas-day-to-remember"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798673394/editorial/news/2026/12/30/alonso-ezenwata-ipswich.jpg"/>
-    <id>tag:chelseafc.com,2026:news:3SlphWgV6H4OKAMoBGtS04</id>
-    <published>2026-12-30T23:40:00Z</published>
-    <updated>2026-12-30T23:40:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Match report: Ipswich Town 0-4 Chelsea</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798667228/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312310341.jpg"/>
-    <id>tag:chelseafc.com,2026:news:4PZcfEtZqlHDRfZrYRWN7m</id>
-    <published>2026-12-30T22:16:00Z</published>
-    <updated>2026-12-30T22:16:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Alonso on Ezenwata trust and Joao Pedro caution</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/alonso-on-ezenwata-trust-and-joao-pedro-caution"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798657838/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312297478.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2GkrARwbK9gIHYD58u8bT4</id>
-    <published>2026-12-30T20:00:00Z</published>
-    <updated>2026-12-30T20:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Who is Chelsea striker Chizaram Ezenwata, the teenager who starts against Ipswich?</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/who-is-chelsea-striker-chizaram-ezenwata-starts-against-ipswich"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798658912/editorial/news/2026/12/30/ezenwata-ipswich-arrival.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2PbZn2BYPayy8CcCU36ehx</id>
-    <published>2026-12-30T19:30:00Z</published>
-    <updated>2026-12-30T19:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Confirmed Chelsea line up vs Ipswich Town</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-ipswich-town-301226"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798657115/editorial/news/2026/12/30/DAR_1243-3575925.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6VAQjfMzKjdaq4xtlrZVp6</id>
-    <published>2026-12-30T19:00:00Z</published>
-    <updated>2026-12-30T19:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Josh Acheampong: You never know when your time will come</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/josh-acheampong-you-never-know-when-your-time-will-come"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798558905/editorial/news/2026/12/29/GettyImages-2308377564.jpg"/>
-    <id>tag:chelseafc.com,2026:news:687ta1V0gPXGyi2tybhcci</id>
-    <published>2026-12-30T10:00:00Z</published>
-    <updated>2026-12-30T10:00:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
   </entry>
 </feed>
