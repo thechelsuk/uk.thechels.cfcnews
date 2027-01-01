@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2026-12-31T19:00:00Z</updated>
+  <updated>2027-01-01T00:01:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Happy New Year!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/happy-new-year-2027"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798718090/editorial/news/2026/12/31/GettyImages-2242638887.jpg"/>
+    <id>tag:chelseafc.com,2026:news:2oCuJmcQf14HoNSOOcedf5</id>
+    <published>2027-01-01T00:01:00Z</published>
+    <updated>2027-01-01T00:01:00Z</updated>
+    <summary>Article / Club / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea vs Newcastle United preview: TV channel, kick-off time and how to watch</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-preview-tv-channel-kick-off-time-and-how-to-watch"/>
@@ -104,15 +113,6 @@
     <id>tag:chelseafc.com,2026:news:10O6P257Got0mCaMjvU8HX</id>
     <published>2026-12-31T08:00:00Z</published>
     <updated>2026-12-31T08:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Women’s Super League ticket news: Tottenham away</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-tottenham-away-2026-27"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1711122485/editorial/news/2024/03/22/Brisbane_Road_WSL.jpg"/>
-    <id>tag:chelseafc.com,2026:news:7ppZflRtJjbBVpeJuUbaqn</id>
-    <published>2026-12-31T10:00:00Z</published>
-    <updated>2026-12-31T10:00:00Z</updated>
     <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
