@@ -4,9 +4,36 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2027-01-01T00:01:00Z</updated>
+  <updated>2027-01-01T08:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>2026 in pictures: A year to remember at Stamford Bridge!</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/2026-in-pictures-a-year-to-remember-at-stamford-bridge"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798049974/editorial/news/2026/12/23/GettyImages-2299534468.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5cqI63lEikuHO7VFIxZyyC</id>
+    <published>2027-01-01T08:00:00Z</published>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <summary>Gallery / Men's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>New Year. Half Price. Get 50% off True Blue Membership</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/new-year-half-price-get-50-off-true-blue-membership"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798717291/editorial/tickets%20and%20memberships/Memberships%202026-27/Memberships_2026-27-_Sun-And-Rain.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5Nq7ZS1HMXkkKczDb5ftXy</id>
+    <published>2027-01-01T07:00:00Z</published>
+    <updated>2027-01-01T07:00:00Z</updated>
+    <summary>Article / Membership / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>The Chelsea Academy senior debuts in 2026</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/the-chelsea-academy-senior-debuts-in-2026"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798681543/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312321023.jpg"/>
+    <id>tag:chelseafc.com,2026:news:6c9O1JeZ7mr7a7cErvRjUZ</id>
+    <published>2027-01-01T06:00:00Z</published>
+    <updated>2027-01-01T06:00:00Z</updated>
+    <summary>Article / Academy / date-source:article</summary>
+  </entry>
   <entry>
     <title>Happy New Year!</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/happy-new-year-2027"/>
@@ -87,32 +114,5 @@
     <published>2026-12-31T11:00:00Z</published>
     <updated>2026-12-31T11:00:00Z</updated>
     <summary>Article / News / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Revealed: Your Player of the Match against Ipswich!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-ipswich"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798706172/editorial/news/2026/12/31/GettyImages-2312314267.jpg"/>
-    <id>tag:chelseafc.com,2026:news:58Vpnga4sVQG9amMdZvrWp</id>
-    <published>2026-12-31T09:30:00Z</published>
-    <updated>2026-12-31T09:30:00Z</updated>
-    <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Match gallery: Blues end 2026 in style!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/match-gallery-blues-end-2026-in-style"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798706282/editorial/news/2026/12/31/GettyImages-2312319319.jpg"/>
-    <id>tag:chelseafc.com,2026:news:1vlpxibK4pq2rKhgzc9Qdc</id>
-    <published>2026-12-31T09:00:00Z</published>
-    <updated>2026-12-31T09:00:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Nathalie Bjorn on being stronger for a challenging year and looking to a promising 2027</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/nathalie-bjorn-on-coming-out-stronger-after-a-challenging-year-and-looking"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798023836/editorial/news/2026/12/23/GettyImages-2310696563.jpg"/>
-    <id>tag:chelseafc.com,2026:news:10O6P257Got0mCaMjvU8HX</id>
-    <published>2026-12-31T08:00:00Z</published>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <summary>Article / Women's Team / date-source:article</summary>
   </entry>
 </feed>
