@@ -4,9 +4,18 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2027-01-01T14:30:00Z</updated>
+  <updated>2027-01-01T17:00:00Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea vs Newcastle: Key statistics and facts</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-newcastle-key-statistics-and-facts"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798802183/editorial/news/2027/01/01/Chelsea_huddle_pre-match.jpg"/>
+    <id>tag:chelseafc.com,2026:news:0kAdDJXnP9OkXrxlhCfJE</id>
+    <published>2027-01-01T17:00:00Z</published>
+    <updated>2027-01-01T17:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Who is Chelsea's best darts player?</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/video/261214-darts-competition-or-full-version"/>
@@ -105,14 +114,5 @@
     <published>2027-01-01T06:00:00Z</published>
     <updated>2027-01-01T06:00:00Z</updated>
     <summary>Article / Academy / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>Happy New Year!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/happy-new-year-2027"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798718090/editorial/news/2026/12/31/GettyImages-2242638887.jpg"/>
-    <id>tag:chelseafc.com,2026:news:2oCuJmcQf14HoNSOOcedf5</id>
-    <published>2027-01-01T00:01:00Z</published>
-    <updated>2027-01-01T00:01:00Z</updated>
-    <summary>Article / Club / date-source:article</summary>
   </entry>
 </feed>
