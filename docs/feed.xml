@@ -4,9 +4,27 @@
   <link rel="alternate" href="https://www.chelseafc.com/en/news/latest-news"/>
   <link rel="self" href="https://cfcnews.thechels.uk/feed.xml"/>
   <id>tag:chelseafc.com,2026:latest-news</id>
-  <updated>2027-01-01T17:00:00Z</updated>
+  <updated>2027-01-02T09:00:05Z</updated>
   <author><name>thechelsuk</name></author>
   <subtitle>Unofficial Atom feed generated from Chelsea FC's news listing API.</subtitle>
+  <entry>
+    <title>Chelsea Women's season so far: September</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-womens-season-so-far-september"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1796911724/editorial/news/2026/12/10/GettyImages-2296878855.jpg"/>
+    <id>tag:chelseafc.com,2026:news:5DaowGoWalfgYpxXcb2Ci4</id>
+    <published>2027-01-02T09:00:05Z</published>
+    <updated>2027-01-02T09:00:05Z</updated>
+    <summary>Article / Women's Team / date-source:article</summary>
+  </entry>
+  <entry>
+    <title>Caicedo on his growing influence at Chelsea in programme exclusive</title>
+    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/caicedo-on-his-growing-influence-at-chelsea-in-programme-exclusive"/>
+    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798725932/editorial/news/2026/12/31/cover_website_newcastle_3.jpg"/>
+    <id>tag:chelseafc.com,2026:news:33bGAts9o90TtL2lPag8Qh</id>
+    <published>2027-01-02T06:00:00Z</published>
+    <updated>2027-01-02T06:00:00Z</updated>
+    <summary>Article / Men's Team / date-source:article</summary>
+  </entry>
   <entry>
     <title>Chelsea vs Newcastle: Key statistics and facts</title>
     <link rel="alternate" href="https://www.chelseafc.com/en/news/article/chelsea-vs-newcastle-key-statistics-and-facts"/>
@@ -96,23 +114,5 @@
     <published>2027-01-01T09:00:00Z</published>
     <updated>2027-01-01T09:00:00Z</updated>
     <summary>Article / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>2026 in pictures: A year to remember at Stamford Bridge!</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/gallery/2026-in-pictures-a-year-to-remember-at-stamford-bridge"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798049974/editorial/news/2026/12/23/GettyImages-2299534468.jpg"/>
-    <id>tag:chelseafc.com,2026:news:5cqI63lEikuHO7VFIxZyyC</id>
-    <published>2027-01-01T08:00:00Z</published>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <summary>Gallery / Men's Team / date-source:article</summary>
-  </entry>
-  <entry>
-    <title>The Chelsea Academy senior debuts in 2026</title>
-    <link rel="alternate" href="https://www.chelseafc.com/en/news/article/the-chelsea-academy-senior-debuts-in-2026"/>
-    <link rel="enclosure" type="image/jpeg" href="https://img.chelseafc.com/image/upload/v1798681543/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312321023.jpg"/>
-    <id>tag:chelseafc.com,2026:news:6c9O1JeZ7mr7a7cErvRjUZ</id>
-    <published>2027-01-01T06:00:00Z</published>
-    <updated>2027-01-01T06:00:00Z</updated>
-    <summary>Article / Academy / date-source:article</summary>
   </entry>
 </feed>
